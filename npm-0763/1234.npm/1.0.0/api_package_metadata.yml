@@ -1,0 +1,42 @@
+{
+    "name": "1234.npm",
+    "version": "1.0.0",
+    "description": "",
+    "main": "start.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1234.npm@1.0.0",
+    "_shasum": "4b9ce98812e40be32aa8af41cb9e9a6c2c0c9671",
+    "_from": ".",
+    "_npmVersion": "3.10.9",
+    "_nodeVersion": "7.1.0",
+    "_npmUser": {
+        "name": "anonymousshao",
+        "email": "1542533006@q.com"
+    },
+    "dist": {
+        "shasum": "4b9ce98812e40be32aa8af41cb9e9a6c2c0c9671",
+        "tarball": "https://registry.npmjs.org/1234.npm/-/1234.npm-1.0.0.tgz",
+        "integrity": "sha512-ddjp4CLd/75E0EX3syHx/3p0LCVC/KBggP1oIlC3OqIS27mzgv+gLNIZWAFphP+y7KpF8W65V4N5RAf2DhPvQw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGq0NHwXShoD5D7H9uYm2WD46Qdc4snj+Mi+YVX51MDAAiBDXP8HntVO3Bdu+uKpF68mpxSYNXtwi6/UvxUgLdWyWQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "anonymousshao",
+            "email": "1542533006@q.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/1234.npm-1.0.0.tgz_1489912955726_0.2934767110273242"
+    }
+}

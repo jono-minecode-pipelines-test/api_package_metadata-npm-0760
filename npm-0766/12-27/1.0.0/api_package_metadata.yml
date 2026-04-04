@@ -1,0 +1,45 @@
+{
+    "name": "12-27",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "cc": "node index"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "12-27@1.0.0",
+    "_nodeVersion": "12.13.1",
+    "_npmVersion": "6.12.1",
+    "dist": {
+        "integrity": "sha512-D5aoQyZisq3mFg6D6l6cmZT9gB7jXhKM11E4cKPo7xNNRl+ugoPY/3aLYxwDZHMW7oKUJdDP8hJtsDu1wJrFsA==",
+        "shasum": "76436d827373803e780197b308b8b61a614c2cd6",
+        "tarball": "https://registry.npmjs.org/12-27/-/12-27-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 315,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeBejnCRA9TVsSAnZWagAA3UEP/2boxRqlZbIEr72hyQwx\nZbCfqz1wDsscdvlNgh2fBIZNsaoxqX2fahP7EbqtM2WALPB1o//BOCHJ6mLw\nZFpC4DSQ776e/P6maBhPExaqubYtZyOOJ/+GYzo/e7y7Z2M2LhhdVglyiWvb\nPryOXr8drpL6imQWv4whc6nS35XTb53o79gsHJau6G/hMyKG2059H8jn74KC\n5dzaAtqTjayMvXFMPWD0AfP3ZLzbRLqdj1hHKjkb8Db1BHShKWdXB/p0ZwyG\nGVCvHeqz8KU+TRwW52d+IJbqVyKsbdhwJHyhiGN0Y8bQ7/1NPln15wqMNeCx\n5ZDjIRSG3veh4QRzfYSvtymV73DhszXnr94NC3ag6INq31ImK7b2cRnAOb9k\nHh8ii/GghXT8F3qXgpSsYlYNDKRbiNa70mdxpLyOnatWMrK/rzjJS2CfwuG+\nzj57lcMzMF6i5cXDLJ4ZIb1APQJLW+LZYJArQ1vUngXFA6mu64iR76M1AuDv\nIT9X20SuLF4jG/rdFtwInEra5lvXCy3zUfWiFI9lhkWTaHsNZpAH8DUdb0aS\nTQWs8OtlV5+kKyUfe96AXEwruWmRkahPOJn8G7UOVWM8ucpZKJXiRkLgValM\nWGPqPJa6j/DbRMiw+069Dg0gYmkGKqtVNdu/tZCgZXlcr43brwSA14kdHKnk\ntmO3\r\n=jd66\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCM7zD0RM6hODzZOlbilXplyOg+IyWiXMHplgBU1WbKCgIhANTRkKvfV8fJ5c/iwG0Jkeql0hLn6OICsG/Z4dXGVc+r"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "qiaoqianbang",
+            "email": "794531775@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "qiaoqianbang",
+        "email": "794531775@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12-27_1.0.0_1577445607362_0.16685858547393173"
+    },
+    "_hasShrinkwrap": false
+}
