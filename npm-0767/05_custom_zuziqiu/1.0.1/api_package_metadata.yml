@@ -1,0 +1,47 @@
+{
+    "name": "05_custom_zuziqiu",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "05_custom_zuziqiu@1.0.1",
+    "_nodeVersion": "14.2.0",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-hC1SHYl/NXGq9/m7ew3aupfUpphJlV2BaHKpXxxPqlGwgYoxZcsNlVrrIzmk/gcbx4Zj6qx8kbjocMKFNCkqZA==",
+        "shasum": "5d01ede20b40f410f5c1f2d7b46ad6eafc1af976",
+        "tarball": "https://registry.npmjs.org/05_custom_zuziqiu/-/05_custom_zuziqiu-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 391,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhudzXCRA9TVsSAnZWagAAYLEP/jvy6s8WI35uSYrUWR3b\nRLLy8VnIfpAKnJstGA0ENh87aHI33nLCE0gyKnotLa6/+a6vGM2487oOd0Ln\nXApLMMQm67NVq5hfhOkMmYDAm5Orgt6S3+zUy2Tbu2jyRGBUjb3GWJjeBdV7\nmRqC1AqutIZRJOVPaUUxJ+XldG96tttPI2us32/cS9qGgLHJGDy87H0dq+qO\nanUq+4daAyyLT2YSEJFBx/8x4f3kHI3UpUjHj6b8Yx3O6hEaJmMN7G96NTE6\nCqMt3goMOhBCe2TqIxp5gLBxMEAiR00XXz80Ouk2QR8dBNVpp9WTwDpp8X5Y\nJUQBnwqsmHF1iOYHjtbu/ijq5g8D4kdG6nUg3rtA2uyCk1yD0QD5Cwrql/1I\nOVwKas57S0b0c6iSElsO7NjB1I7G/PWBJOU3TUWwwXz2X5D9ZV+nHi77zp0L\nXGIB72qBCbwPvqoBU6m0m6RMCxVibJeXpQf5wCr9q2sDsrWx7EbhHQSRxNCs\nQUuMP+y5bMPzo3KEGfroifudFIkDoDZPsO++YCixbuWmPQleBWiDjzL4nzhr\nkhVBgfaWSUBjjl3ZBTMoGhvVnYLoTvAwqtsNKxgjieRzRfMio7byz2P/sOx+\ne3IY2lePj/OFOiFyAwxprq0gHp6dY+Tcoy//1kv2MiBn5cyFjZptSAi1sPDg\n65WZ\r\n=RsMK\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFJ+ErLHy2AGk7nc/jG3yAEJVdGJoHlEjWbrdi9J1S0GAiEA2k3Z+UAFu7v8VcrmT+vlG13uP7w7rifrqZ7IO1xVkfg="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zuziqiu",
+        "email": "804815006@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zuziqiu",
+            "email": "804815006@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05_custom_zuziqiu_1.0.1_1635870345876_0.765958540507216"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,46 @@
+{
+    "name": "05_custom_zuziqiu",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "05_custom_zuziqiu@1.0.0",
+    "_nodeVersion": "14.2.0",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-etZJn2ZberewbPdgktd5VM8MceqTrt4kG0ODsvJtbtKe8FUcBAbWWqN2gdQjyOgmDV7r+Q9hSghUQWQuzCWPkQ==",
+        "shasum": "807dec56869f090b12d29704b9dea94c303a874e",
+        "tarball": "https://registry.npmjs.org/05_custom_zuziqiu/-/05_custom_zuziqiu-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 391,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCiQCFUBefdDxtT8Sjq+Wgpb1bA/VA6hUfs+ck4Xopq5wIgRIJnBxysl15iAY6hD/itVu1d49T+1kvKV4QqtlCRDHo="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zuziqiu",
+        "email": "804815006@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zuziqiu",
+            "email": "804815006@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05_custom_zuziqiu_1.0.0_1635869459574_0.5843293772200708"
+    },
+    "_hasShrinkwrap": false
+}
