@@ -1,0 +1,48 @@
+{
+    "name": "1129-custom-test",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "1129-custom-test@1.0.0",
+    "_nodeVersion": "14.18.1",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-r28uHIz7McVjgGpEWSmMZXZ5feQ5n/IJiFJaIcXCsKXmV+t6huep7mM2GmFy9UtCLu6sdLppm8dULVh3ZRFktA==",
+        "shasum": "700a50c1f47795af46cdf8d38d2178c97db0576a",
+        "tarball": "https://registry.npmjs.org/1129-custom-test/-/1129-custom-test-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 414,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhpGjGCRA9TVsSAnZWagAAHmoP/10Qt4Z2siVeds/sEb1n\n4mm6ybG4Prk0E4gkKHiCrK28ZtALZYGIftJ5yXTpWGRGY4T8/2oZ3UvlmfQ7\nVcYgdDm+EULVkrBtNqNtHOfLI4jm0ZdRw5J6Kd0gtC3yqqUmWv2rody5+ZR2\npkZk2NczSiBmECzXyM9qTm39eGh5vq5HZT63MQHLCMD487yK21qsaVBalUDQ\nLNwaRwuLfMuicdMRCj3wf0wDGbkMvE2nBE0DM95AJrvdS1Ka7gqcKivHn3PR\nA4OUNWYc2wpiuL5rgEOyvwCpaVrnOm9jb7NhwH+w1cgDgqpJv/iFN8ib/PGr\nqHK1tys8sQvmgDJMf8lxhjPaIAdi39EeCZWNYuH1tjoGCiXRbqPbXFDi2t40\njxSEXxGP33KpKQThbn0izqlJoLVmLZ/dU3Apg6wT7XcGEx6DDPKMuw/nS2hZ\ntQ6vajefw/p9Xmm8vIecc6486IJbWvEZmKWb/GxaNurjjwPdezxdX6C9CXec\n1uNXha44SRnSAkzz8IZQHa66L/uAS8StOT+WjTq6O+l8ZM3lL1GeoYJjUpyA\nUE0d9xnj+KZ9oan9Xydn7T6BzDP/CEcuqF8sB5M+1cantp+fz6NoeDgen8rF\nn+cJj74Hidts0kI49I8l2XL1w7Wa0XO7UXPU9ZJnxx21bx0YUoZR9nJraYTq\nOO0K\r\n=ESKb\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIF2e4OT8AkWaxiYb1UmgMKv4LJwlsYr17nRhYuDIzwH/AiAygm73PnnSsbheuaUDxEBHn7wrdvQbx1emFZZrB+devw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "karengao",
+        "email": "749821414@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "karengao",
+            "email": "749821414@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1129-custom-test_1.0.0_1638164678134_0.9411578992722482"
+    },
+    "_hasShrinkwrap": false
+}
