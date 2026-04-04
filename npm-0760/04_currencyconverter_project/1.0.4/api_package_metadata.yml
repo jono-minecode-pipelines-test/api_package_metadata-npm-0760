@@ -1,0 +1,56 @@
+{
+    "name": "04_currencyconverter_project",
+    "version": "1.0.4",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "04_currencyconverter_project": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@types/node": "^20.11.10",
+        "chalk": "^5.3.0",
+        "g": "^2.0.1",
+        "inquirer": "^9.2.13"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "04_currencyconverter_project@1.0.4",
+    "_nodeVersion": "20.9.0",
+    "_npmVersion": "10.1.0",
+    "dist": {
+        "integrity": "sha512-/aEDM7ElPwvviVBmsPI1EImIgJuisgZmWP/e1Y/ez6BpAabZY6eX0qxgiwTQ/mB/yPvw+Ob6d+ywOFhlR3019Q==",
+        "shasum": "cc804da24d61346edd76bab26a972a22a5b56b9b",
+        "tarball": "https://registry.npmjs.org/04_currencyconverter_project/-/04_currencyconverter_project-1.0.4.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15380,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEH/8foZ3lpg35cGd94oodfOGex8rTW3e6rtiASPWx5nAiEApRbgX0jvZzv8tUhI8ofqu99WxLPg/tiGNp86/BhuLtg="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "iqrazainab",
+        "email": "iqra.learning23@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "iqrazainab",
+            "email": "iqra.learning23@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04_currencyconverter_project_1.0.4_1706618313421_0.7748082283323645"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,44 @@
+{
+    "name": "04fengzhi",
+    "version": "0.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "04fengzhi@0.0.0",
+    "_nodeVersion": "12.16.2",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-ifEEiIr4LCJDel0+ACa8rNXwydpa3EbQgbp3s7z8K4Cy0AtxcA015eAAEMs5/gMUS1XvAHlrvO0BHZZC7jCpzw==",
+        "shasum": "b066fa145a88d6bfc42b51b8f206370df6b0e4a6",
+        "tarball": "https://registry.npmjs.org/04fengzhi/-/04fengzhi-0.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 336,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJel78aCRA9TVsSAnZWagAAoEUP/0F7kXRtD0HZye/ce82U\n6hzCO6Rt98G1qcG+ZdNy+JcI7XdMOu0+xwvzvHT6eKJN2fvGZbHID3mNLaj/\nFbQ72A5AgVE5yqOk2kV3oIgxPaW4BgK7O1xsZlVBXh1QUO5NwlLRXhFzi1/1\nd8GUe122QtLVCe7NWll+tFKx49FiwvE1bgbqDkmaJcXgY3QT1lRSMk0299f/\ntoCr3JKH3SA5olZ8j7iKRVZLmZ5Z6kOfVA/WHo4HhV3PfEBSh9a8hOLR8cwL\n7tNuGPjqt9JwvCxB8GEVM5PrVVZrLAhniuCaiuVq7C3EfCvhKlTdO6ok7XJl\nQTrqzrGMTSeS1T3gj01kH/iYxuRvxKebKBFwZwah/UIhErKxhGM5OSH1lEe2\nWiYOHKhaP9iNWupyWHGDVraO3McHg8twKR60mR2LjvUABB0i2DLIo/OvdL56\nHXtNN3TlyxtIaJWcl8FLUUEXP4GoTCDBupRk5w9Fz4xOtzMKbgnWjpJ6A3XE\neuAR4q7ZgY+9B9TbNdI2LgKausCXn/xZeduaufxBdTuTDjDXhI+ULLVccP9c\n8aG6U91i5O9wsyN+7+IP7bkDeDD770Jjx0z/HyFxOGU3K9ZAOgTP6kWVEcUp\nYvonoYfauQFVL4pOOJZa1mYpbb8HJKXV9fGfldu8L5HjvWIgkPmeUE4QSiRJ\n2izV\r\n=lB3A\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD1PWiR61CsJf6o2LDZ4QVMnkmzIeRvnRUHDpmpJbbT6AIgDQiv8kkZHVH+htKNb1Tp0CcjYzbvB3tzFSd3ffvPq7w="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "qq495447865",
+            "email": "495447865@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "qq495447865",
+        "email": "495447865@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04fengzhi_0.0.0_1587003162008_0.5887030815228957"
+    },
+    "_hasShrinkwrap": false
+}
