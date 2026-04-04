@@ -1,0 +1,88 @@
+{
+    "name": "0vdao",
+    "version": "0.0.10",
+    "description": "\u865a\u62dfdao",
+    "main": "lib/index.js",
+    "module": "lib/index.esm.js",
+    "unpkg": "lib/",
+    "jsdelivr": "lib/",
+    "types": "lib/index.d.ts",
+    "scripts": {
+        "build": "npx rollup -c --extend rollup.config.ts",
+        "test": "ts-node-dev --respawn --transpile-only ./test/index.test.ts",
+        "restart": "rimraf dist && npm run build && npm start",
+        "start": "node ./dist/index.js",
+        "eslint": "eslint . --ext .ts --fix",
+        "pub": "npm publish"
+    },
+    "keywords": [
+        "typescript",
+        "javascript"
+    ],
+    "author": {
+        "name": "ruihuag"
+    },
+    "license": "ISC",
+    "devDependencies": {
+        "@babel/core": "^7.16.12",
+        "@babel/preset-env": "^7.16.11",
+        "@babel/preset-typescript": "^7.16.7",
+        "@rollup/plugin-commonjs": "^21.0.1",
+        "@types/bluebird": "^3.5.36",
+        "@types/node": "^16.11.6",
+        "@typescript-eslint/eslint-plugin": "^5.10.1",
+        "@typescript-eslint/parser": "^5.10.1",
+        "abandonjs": "^3.5.0",
+        "eslint": "^8.7.0",
+        "lint-staged": "^12.0.3",
+        "mock-record": "^1.0.0",
+        "node-notifier": "^8.0.2",
+        "prettier": "^2.4.1",
+        "rh-color": "^0.0.7",
+        "rimraf": "^3.0.2",
+        "rollup": "^2.66.1",
+        "rollup-plugin-babel": "^4.4.0",
+        "rollup-plugin-eslint": "^7.0.0",
+        "rollup-plugin-node-resolve": "^5.2.0",
+        "rollup-plugin-terser": "^7.0.2",
+        "rollup-plugin-typescript2": "^0.31.1",
+        "ts-node": "^10.4.0",
+        "ts-node-dev": "^1.1.8",
+        "ts-toolbelt": "^9.6.0",
+        "tslib": "^2.6.2",
+        "typescript": "^4.4.4"
+    },
+    "gitHead": "59986e85286e0d3691b20056d2041633aacbd205",
+    "_id": "0vdao@0.0.10",
+    "_nodeVersion": "16.20.0",
+    "_npmVersion": "8.13.1",
+    "dist": {
+        "integrity": "sha512-zss+Vx7647VZQAUieHvbrd81C7y8zIe7i4xoLuGNWM88B+y6CEnlBD8ftWeb/meoKuz4YNh9axkE5CaNbFdCyg==",
+        "shasum": "ed8f1f1d363f19e6d64331f3540cc30151133a52",
+        "tarball": "https://registry.npmjs.org/0vdao/-/0vdao-0.0.10.tgz",
+        "fileCount": 11,
+        "unpackedSize": 13634,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCID4FMx+vqhsqedMWhXWfrTjwRD7ngKI8AlsDVmhbuZysAiEAnRFo5T74pAoCLRgNXjGdy7NzhTImxxj2nH4VUsQht9Y="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ruihuag",
+        "email": "3494242908@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ruihuag",
+            "email": "3494242908@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0vdao_0.0.10_1701308100743_0.559828433885343"
+    },
+    "_hasShrinkwrap": false
+}

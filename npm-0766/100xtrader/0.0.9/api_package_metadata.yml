@@ -1,0 +1,69 @@
+{
+    "name": "100xtrader",
+    "version": "0.0.9",
+    "description": "Open Source Algo Trading & Journaling Platform",
+    "bin": {
+        "100xtrader": "bin/100xtrader.js"
+    },
+    "scripts": {
+        "postinstall": "chmod +x bin/100xtrader.js"
+    },
+    "keywords": [
+        "trading",
+        "journal",
+        "algorithmic-trading",
+        "trading-platform",
+        "docker",
+        "npx",
+        "go",
+        "nextjs"
+    ],
+    "author": {
+        "name": "Akshit Madan"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/akmadan/100xtrader.git"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "gitHead": "239deb11218094becd01ae41e52a2bcb431e91ac",
+    "_id": "100xtrader@0.0.9",
+    "bugs": {
+        "url": "https://github.com/akmadan/100xtrader/issues"
+    },
+    "homepage": "https://github.com/akmadan/100xtrader#readme",
+    "_nodeVersion": "24.11.1",
+    "_npmVersion": "11.6.2",
+    "dist": {
+        "integrity": "sha512-NgSB5hXRmWMbHM8CJRiD8h+0LpXaEXGV7VDtKGljkkpIeODa2jvaSqZSVKxU5qx6NDM1eVhU4UxzCgP1D/poPQ==",
+        "shasum": "50e7d21e6d003ace1c77e539c77f71b2a68a1ec2",
+        "tarball": "https://registry.npmjs.org/100xtrader/-/100xtrader-0.0.9.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16889,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEYCIQCvnz9voDo5m2uL+5sg0HHvQArwSSCzvgCxsSfDCq51fAIhANQFp16chivmxi5Ml9ujJ13987rg4/OIv8Mjbw3vAnAz"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "akmadan",
+        "email": "akmadan17@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "akmadan",
+            "email": "akmadan17@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/100xtrader_0.0.9_1763395140005_0.922765138182398"
+    },
+    "_hasShrinkwrap": false
+}

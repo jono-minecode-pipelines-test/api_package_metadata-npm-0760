@@ -1,0 +1,62 @@
+{
+    "name": "1095h-cli",
+    "version": "1.0.1",
+    "main": "lib/index.js",
+    "author": {
+        "name": "1095h"
+    },
+    "bin": {
+        "1095h-cli": "bin/1095h-cli.js"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "@babel/core": "^7.12.7",
+        "@babel/preset-env": "^7.12.7",
+        "browser-sync": "^2.26.13",
+        "del": "^6.0.0",
+        "gulp": "^4.0.2",
+        "gulp-babel": "^8.0.0",
+        "gulp-clean-css": "^4.3.0",
+        "gulp-htmlmin": "^5.0.1",
+        "gulp-if": "^3.0.0",
+        "gulp-imagemin": "^7.1.0",
+        "gulp-load-plugins": "^2.0.5",
+        "gulp-sass": "^4.1.0",
+        "gulp-swig": "^0.9.1",
+        "gulp-uglify": "^3.0.2",
+        "gulp-useref": "^5.0.0",
+        "gulp-watch": "^5.0.1",
+        "node-sass": "^5.0.0"
+    },
+    "_id": "1095h-cli@1.0.1",
+    "dist": {
+        "shasum": "0c87873b194206689ff7283660cbebe82c3b78fe",
+        "integrity": "sha512-Sq1ROsxPMAcz6TAEWWfC2SzNNqGGKxoVYRxLrhgbKzzsUww0wRKi16LfP/FpCReSEvflU37bdAQFh48WGgz2pg==",
+        "tarball": "https://registry.npmjs.org/1095h-cli/-/1095h-cli-1.0.1.tgz",
+        "fileCount": 7,
+        "unpackedSize": 4585,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfyNFLCRA9TVsSAnZWagAAFzcQAKDuzsn7IbbYgpASJlv9\nE9FYKOqRKa1tohgIrZb+orfd49gwBBop66sKYKcBb3UHfsmSiSa42Y1HRQ1P\nK4xCosemN4NrkmEqu860izbzYfb9qYW5sA9mt1QUI6GwQ4dP29mJbE3vmXfc\nSgoJYs8ERcovxt4phDERJLiMT6Fajqe32iLTQd5ocH2nbO+QHQTM5y7FqCAg\nvU9tE7jB/M/PlFCTf+Gr38VjbOXrc8S528g+kiuXI4AaWfzOkJRMHagSv1g5\nsUBiDdxZ8sGZQYDWyjSI4d1K5yKpOxgqmMt7h0kYYw/wKR6qzceIEdP3V56K\nUMnKdsmT0ALO544wAD5YOIMht9BJiFbJ3/Fjw4VGapPLTtkeV8W+jiKywEo/\n6K2yWWbmWnLZAmnNHnybWgVcXfUfd6gH3QFL/aTaOf3gHbMFme8oP9OWGuf+\n1uW398l3PtW7moYVavm019tYdGfH/sVazj+i4C4OHr+YLly8IGEz8kMsVMx3\niQoSWg+13yvhqB495s0L+xz4EGSpshih0UyL+vcONHq2E9O36w+hZqZHFBF2\n/I07Ook/Zo6Ah1Q8IfDORRRhLFVI//by4JzPTZxPTiNsBSt+PPBxnmV5dcxk\nMiEer0AkcS2azlPzRgejX9Kk0PlirO5yA+Npd17sllfgsuNL4MaOcaysiZwP\n9HwH\r\n=jkav\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBdRSrJ6LuY95ON36k/iSO01BoZkiRdN5CD5Vzn1k0g5AiA5EuixTCOoLzVxKj++lm5cbsVL2zoo29B8GZPEKuhOwA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "1095h",
+        "email": "1095huang@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "1095h",
+            "email": "1095huang@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1095h-cli_1.0.1_1606996299429_0.18619429519292208"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,54 @@
+{
+    "name": "1.11week",
+    "version": "1.0.0",
+    "description": "\u8fd9\u662f1\u670811\u65e5\u7684\u5468\u8003\u9898",
+    "main": "index.js",
+    "directories": {
+        "lib": "lib"
+    },
+    "bin": {
+        "xingxiuge_showCon1": "lib/command.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "command": "^0.0.5",
+        "commander": "^6.2.1"
+    },
+    "_id": "1.11week@1.0.0",
+    "_nodeVersion": "14.15.4",
+    "_npmVersion": "6.14.10",
+    "dist": {
+        "integrity": "sha512-sZJZchqMHDaxiuO+/v/6Zwg5yEQ+wpJ7TH9M5AcQbcnB1H5Uu32oTagR+/LnURB+ky9LR85pAUC0N8seQb7FYQ==",
+        "shasum": "ac4bd2de5740207ffa58e885504c36308bce92a2",
+        "tarball": "https://registry.npmjs.org/1.11week/-/1.11week-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 2603,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf+6sCCRA9TVsSAnZWagAAjg8P/1FGzHtWwAt7dC43qxUe\nIPf8wyHjdVQouKd4q1onvtL/NIUgqA6hxBwbORboiQR9MSALkq4U+kRISBRO\nAVYBVhmX3MiUzwQUX5CQ1mF1Y6HyIfWSxTsP7PUY+oc536DwSgeTEScpiQ90\nIWmeO1GIaEY4DWEMErD9Q9CTrUgOEr6ltvtYYEW6RyOULI7qCwGeht1H3d9d\nJz5XSr/J97gyYRlE81sq05QDRHQw63fmh6z3kiPFIpk0SPdI5CtH9W0qs/V0\neKDCXtremo7U1PSyKoNsmHFUPojF2yUKStEVAd8h6NVEQKdiTx9fowkPSYWx\nOnuAa5G9FgVOj1IwYE/O7BY52fLNVtwX9M1zIhfCiW17YuvSzN3nwQLcEj2C\nKg7RX4pqaODPqz38D/n3rBUM3rN4QdJrC3pRVVoMSNZKFEN62xXJHvuuplXP\n1qgWJRdvfwFU1bwq3FFy2Eva2ColWTT0p1RIMxpeGcAb8PCsG5NSK2QFLTm/\nmWK28fj8GX6YPh3TCXnmo+56mkfubIO1ALIBrDThP7fae2ZU0WCedvubyzyU\nTNu93pLqUfX76TF1uShLBffokf3PN0SFVXdt56qMtHvFUjGDyVGHKHXjnMKF\nxmInMeuEV85VK+cbFzAa2mXfpWHwwQPdCsFY2F3o5s8edbS6tSk0R9BTbMqO\nYFZD\r\n=ajPh\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDg6xsww2mSj3g+vJA5RBE/Zd1e30Lt2sZad8q/FznE/gIhAJ/uQ7ZCbIEvi6U3LyB25KkJ7jO2biK8ilguVrj43PDf"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "thesungoddess",
+        "email": "2640403862@qq.com"
+    },
+    "maintainers": [
+        {
+            "name": "thesungoddess",
+            "email": "2640403862@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1.11week_1.0.0_1610328833868_0.192304986913308"
+    },
+    "_hasShrinkwrap": false
+}

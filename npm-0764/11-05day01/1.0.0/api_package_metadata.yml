@@ -1,0 +1,47 @@
+{
+    "name": "11-05day01",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {},
+    "devDependencies": {},
+    "_id": "11-05day01@1.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "8.12.0",
+    "_npmUser": {
+        "name": "caiming18340",
+        "email": "caiming18340@163.com"
+    },
+    "dist": {
+        "integrity": "sha512-NrrIv7P5DhZCKTHuj/QiVJF5PXd+KBT+qRoPNb1kMdiQ+Edgxrtx7ti0a7TwfWRqF4AULcg51zHr/pP+HKRNlA==",
+        "shasum": "2e63c80ef0c0dc61643dcb6c9b4ac1c05ed8ae7b",
+        "tarball": "https://registry.npmjs.org/11-05day01/-/11-05day01-1.0.0.tgz",
+        "fileCount": 11,
+        "unpackedSize": 2518,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJb4AN8CRA9TVsSAnZWagAAQbwP/1fXpRko97Pu6NcN35Z5\nNE0xjypHjLlDGMZi4RCOHqf1v9xDLOB61IhdipcJh7K5B95kx2UPC2GXu5pp\neZyTtsF2wAymTDp506zF52BJ4tUS73ZUmlrvR4wbeBioUXZv73Kk1TYsWCAr\nm5YmDKo1stA8jErh2j9A0WwSLofrOBf+vwhrHzU34j+MXziCq0RwBb4QRE0T\nY06EuGgJ3AkXWjYTLF41uKIJgmZu/c4PJU8VYlyKFGQ8FNbRqMXbHM3DVLgz\n3L7599IG8lxANhArlxdytkYaOZznXH7ZL+rTzXCQkwDDea2QWt46VUfvBCgq\n7I2HJIkrB9y9UpCHVlPIANpL6X2XZcl3oaiMEH5DsXQF1wO8+s5sk05vIJOG\nziiMZSvGEjkFQdaaqtuIvk4B7IUIOS9mUUSI+KFQ9VRM/c3ZBUp/ghp/Mxbl\n9104cDdLCz5VC11+ifzV2dPZgedSpiDHQ9UMorFK9DM87hw6rxUB+0rfF+4u\nKC79xKY0XEJ0OORx1b0ypcDLjO71i/WmVGWlo+yifiUkTPVp1aDmAOvVmlXx\n0lnTNpPrn/zQkUvM0MpHatMOc6zwIbgdd6czCM6vkWXVJTtAls9nr/aK7w/l\nLAFCmVd0q9oh9lVhcKA/Ze+NA1cRS04Sh+pgbnm/7Ka3HgFm7BN5mV4bFNIK\nadPW\r\n=skeH\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCpiFXdolNHAkHgo0qspboWf6mUllyFL1uyI7gYa6nDrgIgCTS2btTambStPd5PLqGjGzTe5HQYhRAjH/tdrSbiGgU="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "caiming18340",
+            "email": "caiming18340@163.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11-05day01_1.0.0_1541407611536_0.9774881478324242"
+    },
+    "_hasShrinkwrap": false
+}

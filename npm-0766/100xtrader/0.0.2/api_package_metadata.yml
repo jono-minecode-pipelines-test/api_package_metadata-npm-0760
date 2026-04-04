@@ -1,0 +1,67 @@
+{
+    "name": "100xtrader",
+    "version": "0.0.2",
+    "keywords": [
+        "trading",
+        "journal",
+        "algorithmic-trading",
+        "trading-platform",
+        "docker",
+        "npx"
+    ],
+    "author": {
+        "name": "Your Name"
+    },
+    "license": "MIT",
+    "_id": "100xtrader@0.0.2",
+    "maintainers": [
+        {
+            "name": "akmadan",
+            "email": "akmadan17@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/yourusername/100xtrader#readme",
+    "bugs": {
+        "url": "https://github.com/yourusername/100xtrader/issues"
+    },
+    "bin": {
+        "100xtrader": "bin/100xtrader.js"
+    },
+    "dist": {
+        "shasum": "de500dd8a5a6e815ac513ce8b9066d68f0797d20",
+        "tarball": "https://registry.npmjs.org/100xtrader/-/100xtrader-0.0.2.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-fcquHotWL/g15sp8JQVjT2ZmmJu6GPtKqDXSVw0IHdOg9V6gm41HyafGa4JE9xWp6BxnXMKJl3t8ZSFMszC8Ow==",
+        "signatures": [
+            {
+                "sig": "MEYCIQDsl2BY3I6dteBig9jiSV7jlQwb0+iAlPlaqvO5oN9V7gIhALraWIQN5J3III8bcSqTfRDLWwaXP+5RvP9GpcSWAnL/",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 13678
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "gitHead": "c5c8fc6b31de6d36a77a4d88ffaa5f933ae87ea8",
+    "scripts": {
+        "postinstall": "chmod +x bin/100xtrader.js"
+    },
+    "_npmUser": {
+        "name": "akmadan",
+        "email": "akmadan17@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/yourusername/100xtrader.git",
+        "type": "git"
+    },
+    "_npmVersion": "11.6.2",
+    "description": "A comprehensive trading journal platform - Run without cloning!",
+    "directories": {},
+    "_nodeVersion": "24.11.1",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/100xtrader_0.0.2_1763380017480_0.24967245546466654",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

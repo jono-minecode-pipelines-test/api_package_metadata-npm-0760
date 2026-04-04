@@ -1,0 +1,42 @@
+{
+    "name": "10-10",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "10-10@1.0.0",
+    "_shasum": "2cf60d178b721f5e8affffd9dc3e4f7359adea4e",
+    "_from": "Desktop\\20160751\\SJH\\Week 10\\10-10\\lib",
+    "_resolved": "file:Desktop\\20160751\\SJH\\Week 10\\10-10\\lib",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.10.0",
+    "_npmUser": {
+        "name": "kkieek",
+        "email": "ethan9867@gmail.com"
+    },
+    "dist": {
+        "shasum": "2cf60d178b721f5e8affffd9dc3e4f7359adea4e",
+        "tarball": "https://registry.npmjs.org/10-10/-/10-10-1.0.0.tgz",
+        "integrity": "sha512-FhHF82P6lzVkD3kA1gIR6XOFDyrOpxzyh7iwAOfwBs4qd/l0scSkvoxMA0O4PR2oF5usFKRf3EhH8eKlbGP/3w==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIC+OhZ9iHoRUUBOhc3YCfWdTFzzgiLNMvcGLVkWvs+nwAiEAk7Y5C+yZvcShkqyKhFBVTWafqi5CmfRM58mGk7etj44="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "kkieek",
+            "email": "ethan9867@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10-10-1.0.0.tgz_1496204303481_0.8393502475228161"
+    }
+}

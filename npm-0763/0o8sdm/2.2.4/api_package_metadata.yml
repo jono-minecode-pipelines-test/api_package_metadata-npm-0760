@@ -1,0 +1,45 @@
+{
+    "name": "0o8sdm",
+    "version": "2.2.4",
+    "description": "0o8sdm",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "kevincollins765f"
+    },
+    "license": "ISC",
+    "_id": "0o8sdm@2.2.4",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-378o4s0VsHHVVHyOIr99FuHP7qgznBvNV3wU/Avve8M4SmHjWhTpVZl2oboomq8X7ltGBvq/Cq816iD80k25TQ==",
+        "shasum": "751d23ae12700491e03eef20cd08df860817d0f1",
+        "tarball": "https://registry.npmjs.org/0o8sdm/-/0o8sdm-2.2.4.tgz",
+        "fileCount": 2,
+        "unpackedSize": 862,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICzuhwVqvNEeqlkpYioNrxTsk/NZQYfAOCq1IPFIKRSOAiEAw1NhxmnyS1yPOaVBkq8J7OW5qAS5DA8xRK+ADDWX09U="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kevincollins765f",
+        "email": "kevincollins765f@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kevincollins765f",
+            "email": "kevincollins765f@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0o8sdm_2.2.4_1683481074358_0.6298568844459136"
+    },
+    "_hasShrinkwrap": false
+}

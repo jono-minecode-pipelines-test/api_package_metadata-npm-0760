@@ -1,0 +1,71 @@
+{
+    "name": "1-out-of-n",
+    "version": "0.1.0",
+    "description": "1-out-of-n oblivious transfer",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/wyatt-howe/1-out-of-n.git"
+    },
+    "keywords": [
+        "1-in-n",
+        "1-out-of-n",
+        "ot",
+        "oblivious-transfer",
+        "oblivious",
+        "transfer"
+    ],
+    "author": {
+        "name": "Wyatt Howe",
+        "email": "whowe@bu.edu"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/wyatt-howe/1-out-of-n/issues"
+    },
+    "homepage": "https://github.com/wyatt-howe/1-out-of-n/#README",
+    "dependencies": {
+        "eslint": "^7.2.0",
+        "eslint-plugin-requirejs": "^4.0.0",
+        "libsodium": "^0.7.6",
+        "libsodium-wrappers": "^0.7.6",
+        "libsodium-wrappers-sumo": "^0.7.6"
+    },
+    "gitHead": "5879017c7e263445507db9a5c17f063b2836ffa1",
+    "_id": "1-out-of-n@0.1.0",
+    "_nodeVersion": "14.4.0",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-hdVUJuQxSi6KkeU4ZZ17oOOOaOr49y7fpF8zSRNNImX7VpIfueWfcAmIYsINP7XVdRJDi2Ezh7N4wO36Q5Vp3w==",
+        "shasum": "f959bc8e839c47893051de5f31d8fe09ed1f557c",
+        "tarball": "https://registry.npmjs.org/1-out-of-n/-/1-out-of-n-0.1.0.tgz",
+        "fileCount": 7,
+        "unpackedSize": 8866,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJe5sMBCRA9TVsSAnZWagAAKi4P/R65QBmAIYp2GwzmcnCU\nK8MpiEyQtVeRSNl7FH9nLN4hLOK7xZHjSPr0HZbTvF8d24OQsJFrf0+KugXT\n+6aKKRjvW7XaNyf7RjG+Q83mD2InpmQnlsoQoDc6fdDxWqevyl+DofZuzkty\nOmCiJrrx4nkxA2GQJ6Xnx5uzT6pk3nU6IuIk0Uu47wwe91O6S8RnRIpCFXcC\nvNFebs47RqwK3XpuvJGeLPm/agd9IYm6ZT9hKP/SL2UPxiCsT8v9DILUon62\nX781K/NrGZRBdKNegpU5criQerH9oL/ZTRU91drYr1SoelHBNUZXWU2UAMs4\nscIPkRhgeVEI/msYDIZhQ9Aykp49wCbHPuVGWeRFRUwnyGDAY8CRnzfidMy+\nvtUIzMsMHzulV4MsHRHmjIeyTP6nNx08cDB88UJPvwn8rLr0uvZtGpROFOJQ\npjggkAmHddZA2lXI/r1qrjqDMgaDeaK7WO9oQf96Pq6ZJqlf85kmEgtfVBPs\nBedXU9gpHPuOGTfMfzRUx7ea2fnJcxaQN/EdlgWmTapjuh2/E1O8GKerhLjx\nsrybJmvmWKsAe78nOLmqmYXt2R6zU4Efi+iUENItzjc9qK9ZAJ7nv96crvTl\n2gE8HCvi5eunNTNe8xtSYMCaQ/OTcStc31rWwXZzeaLzCacZXF+gWQotcub/\nH7NF\r\n=7vAp\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD+RK9qiKgtXJkIYx/aWiphUJwUtRdrNT1wsqRGdNLJQgIhAKyW7IIEghWzTDFeeTYEx1eMXWWltPZXnDqLZdN0dCNd"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "whowe",
+            "email": "whowe@bu.edu"
+        }
+    ],
+    "_npmUser": {
+        "name": "whowe",
+        "email": "whowe@bu.edu"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-out-of-n_0.1.0_1592181504927_0.03424217525520046"
+    },
+    "_hasShrinkwrap": false
+}

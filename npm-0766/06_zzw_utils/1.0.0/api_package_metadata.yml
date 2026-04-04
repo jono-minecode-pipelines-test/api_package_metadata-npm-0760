@@ -1,0 +1,58 @@
+{
+    "name": "06_zzw_utils",
+    "version": "1.0.0",
+    "keywords": [
+        "math,",
+        "1111",
+        "2222"
+    ],
+    "author": {
+        "name": "zzw"
+    },
+    "license": "ISC",
+    "_id": "06_zzw_utils@1.0.0",
+    "maintainers": [
+        {
+            "name": "zhaoziwen",
+            "email": "869982483@qq.com"
+        }
+    ],
+    "dist": {
+        "shasum": "b7d1ab58b2af3023778caecf1c814d4d91e8365a",
+        "tarball": "https://registry.npmjs.org/06_zzw_utils/-/06_zzw_utils-1.0.0.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-Tfr2XrxHFAEqRGNoZY2aYqVGGepWtIvHtsnmpluls247Q6tzPrpPfG0Br+ZxkHltxsfQrKHux1Hv1B3+B6m5XQ==",
+        "signatures": [
+            {
+                "sig": "MEUCICQC/MTrM3xOqCnAUPoJhtgoEpxylciNgn/4TFVIHmfgAiEA0yazYryqKROCVbbM3Wa5CeWIM2xhImatCGuP3weMjTE=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 601
+    },
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "zhaoziwen",
+        "actor": {
+            "name": "zhaoziwen",
+            "type": "user",
+            "email": "869982483@qq.com"
+        },
+        "email": "869982483@qq.com"
+    },
+    "licenses": [
+        "MIT"
+    ],
+    "_npmVersion": "10.9.2",
+    "description": "delevlop by zzw",
+    "directories": {},
+    "_nodeVersion": "22.16.0",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/06_zzw_utils_1.0.0_1750422701357_0.9015153080765801",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

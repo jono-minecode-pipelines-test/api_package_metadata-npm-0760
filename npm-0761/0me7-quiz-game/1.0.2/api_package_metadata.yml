@@ -1,0 +1,60 @@
+{
+    "name": "0me7-quiz-game",
+    "version": "1.0.2",
+    "description": "A typescript quiz of 7 questions with a secret prize in end.",
+    "main": "index.js",
+    "bin": {
+        "0me7-quiz-game": "index.js"
+    },
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Muhammad Omer"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "chalk-animation": "^2.0.3",
+        "inquirer": "^9.3.5",
+        "terminal-link": "^3.0.0"
+    },
+    "devDependencies": {
+        "@types/chalk-animation": "^1.6.3",
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "0me7-quiz-game@1.0.2",
+    "gitHead": "0b1d3cdbe92dd8fc06779dd6ab9861bd381f44fe",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-3MEGMd5GlCIWU623H3LV4tiusoUf9KwpAnLVCjDEckmln2BlK5kWwMaHQd6S8KZ3e5yN/sHxQgQ5iX1D7XWyEQ==",
+        "shasum": "470329de6a1c5f7e2e130b48eb086b4ff1b8e81a",
+        "tarball": "https://registry.npmjs.org/0me7-quiz-game/-/0me7-quiz-game-1.0.2.tgz",
+        "fileCount": 5,
+        "unpackedSize": 25333,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAV2nzgrhma4y32mwAA0SADmLz4gq23rWAGAuMUxqBXeAiB3od3p615EXS53gHiabriut/hiD6YUGB07oSJpMnq5SA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mo.0mer",
+        "email": "omerspac@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mo.0mer",
+            "email": "omerspac@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0me7-quiz-game_1.0.2_1721203533701_0.6120799698498502"
+    },
+    "_hasShrinkwrap": false
+}

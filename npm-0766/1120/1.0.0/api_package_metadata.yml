@@ -1,0 +1,41 @@
+{
+    "name": "1120",
+    "version": "1.0.0",
+    "description": "",
+    "main": "one.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1120@1.0.0",
+    "_shasum": "047f57e28c130298356737dc8ef4caa6add3eca3",
+    "_from": ".",
+    "_npmVersion": "3.10.8",
+    "_nodeVersion": "7.0.0",
+    "_npmUser": {
+        "name": "cc_zhaoke",
+        "email": "cc_zhaoke@163.com"
+    },
+    "dist": {
+        "shasum": "047f57e28c130298356737dc8ef4caa6add3eca3",
+        "tarball": "https://registry.npmjs.org/1120/-/1120-1.0.0.tgz",
+        "integrity": "sha512-zq6Amr3kSBsS2cFttazCwDR8s/FK0nBRuRsjhlg1LFJX4CdG0yG2+EBhcjABggwKsjmsh3y7MGukk5BFCm7EGQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHl1kp5uDDXuNKfymdPEc5eRvvG5WaoAhhJRmQk+ZUYdAiBwq5ado5w7h7Pfj07XU+hqj2mDhyshoMVF1EI6ceUwtA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "cc_zhaoke",
+            "email": "cc_zhaoke@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-18-east.internal.npmjs.com",
+        "tmp": "tmp/1120-1.0.0.tgz_1479640078149_0.06401212397031486"
+    }
+}

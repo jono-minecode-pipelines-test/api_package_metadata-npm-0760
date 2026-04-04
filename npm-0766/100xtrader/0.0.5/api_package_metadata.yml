@@ -1,0 +1,69 @@
+{
+    "name": "100xtrader",
+    "version": "0.0.5",
+    "keywords": [
+        "trading",
+        "journal",
+        "algorithmic-trading",
+        "trading-platform",
+        "docker",
+        "npx",
+        "go",
+        "nextjs"
+    ],
+    "author": {
+        "name": "Akshit Madan"
+    },
+    "license": "MIT",
+    "_id": "100xtrader@0.0.5",
+    "maintainers": [
+        {
+            "name": "akmadan",
+            "email": "akmadan17@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/akmadan/100xtrader#readme",
+    "bugs": {
+        "url": "https://github.com/akmadan/100xtrader/issues"
+    },
+    "bin": {
+        "100xtrader": "bin/100xtrader.js"
+    },
+    "dist": {
+        "shasum": "17efcf4a9493588fc0c9ac3451d73bc96752acb8",
+        "tarball": "https://registry.npmjs.org/100xtrader/-/100xtrader-0.0.5.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-Kej8k9sjsQnkrCi6RdNX1dJ3qyqWY1FCaUCEsLF5s+OFv9Pp/3Y6pxeG+ac150daUDbWQ6+HjbydoDlH1v6F+Q==",
+        "signatures": [
+            {
+                "sig": "MEYCIQDXSmYpe85d76ll3feo3r+ihMtQiJF8/dnD4aMK3X0L4AIhANx3AwdV0+oiVPA+qfQ+5kyU4agP3hHgqOP97Z01rkaJ",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 16889
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "gitHead": "38ddd18c38ff35cf513e7d53098a8500b854d77c",
+    "scripts": {
+        "postinstall": "chmod +x bin/100xtrader.js"
+    },
+    "_npmUser": {
+        "name": "akmadan",
+        "email": "akmadan17@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/akmadan/100xtrader.git",
+        "type": "git"
+    },
+    "_npmVersion": "11.6.2",
+    "description": "Open Source Algo Trading & Journaling Platform",
+    "directories": {},
+    "_nodeVersion": "24.11.1",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/100xtrader_0.0.5_1763382830441_0.9563180565296108",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "name": "0lssxl",
+    "version": "3.0.5",
+    "description": "0lssxl",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "michaelwright37uk"
+    },
+    "license": "ISC",
+    "_id": "0lssxl@3.0.5",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-KIAMXlAfXleQGIWuhgwd1kTTFMKivwRbfM7VOyEPkuOUCyTcyuJnHMSBC0KkrF+DKVLSUz58HF+9qaLxhcUTrA==",
+        "shasum": "3bf7bf3341714eb7a6501cd3ab6246eb39521d38",
+        "tarball": "https://registry.npmjs.org/0lssxl/-/0lssxl-3.0.5.tgz",
+        "fileCount": 2,
+        "unpackedSize": 770,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDqV1qX1fu1CsE4S+hcVDxTLBIHTRL4vKJovsJ89GwRsgIhAIysXULEE4yQKvECIKffb2wneghXuCcRbHBjnvZjWSxA"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "michaelwright37uk",
+        "email": "michaelwright37uk@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "michaelwright37uk",
+            "email": "michaelwright37uk@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0lssxl_3.0.5_1683321708410_0.27425527685903894"
+    },
+    "_hasShrinkwrap": false
+}

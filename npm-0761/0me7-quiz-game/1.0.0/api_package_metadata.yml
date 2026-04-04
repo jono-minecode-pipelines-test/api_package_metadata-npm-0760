@@ -1,0 +1,57 @@
+{
+    "name": "0me7-quiz-game",
+    "version": "1.0.0",
+    "author": {
+        "name": "Muhammad Omer"
+    },
+    "license": "ISC",
+    "_id": "0me7-quiz-game@1.0.0",
+    "maintainers": [
+        {
+            "name": "mo.0mer",
+            "email": "omerspac@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "db6f7961613360381a75ad5b5730bfee744499b8",
+        "tarball": "https://registry.npmjs.org/0me7-quiz-game/-/0me7-quiz-game-1.0.0.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-W2Q7QYNHdMi9Cj0D5r1C+rJH5GYcBhF/U0K95hVfezydc81OTWZ3zXA+nAPPhWIfuyz0xyqD5Lzwo/5qkndJ1w==",
+        "signatures": [
+            {
+                "sig": "MEUCIAj+x2qaca9ly9Dh/Y8TnVYcRiFth5oJXs2Uj5+9XVzyAiEAwW+aJOapKDHaBGH/4LUpAYwM2Zpc0+aMzix31aZbutY=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 25168
+    },
+    "main": "index.js",
+    "type": "module",
+    "gitHead": "9341d992865aeded5665a3042f5671d99ee13b2d",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "mo.0mer",
+        "email": "omerspac@gmail.com"
+    },
+    "_npmVersion": "10.5.0",
+    "description": "A typescript quiz of 7 questions with a secret prize in end.",
+    "directories": {},
+    "_nodeVersion": "20.11.1",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.3.5",
+        "terminal-link": "^3.0.0",
+        "chalk-animation": "^2.0.3"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/chalk-animation": "^1.6.3"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0me7-quiz-game_1.0.0_1720943953663_0.06871527297895774",
+        "host": "s3://npm-registry-packages"
+    }
+}

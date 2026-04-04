@@ -1,0 +1,46 @@
+{
+    "name": "07_elliot_module",
+    "version": "1.0.0",
+    "description": "my first package",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "elliot_j"
+    },
+    "license": "MIT",
+    "_id": "07_elliot_module@1.0.0",
+    "_npmVersion": "6.5.0-next.0",
+    "_nodeVersion": "11.6.0",
+    "_npmUser": {
+        "name": "elliot_j",
+        "email": "921590274@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-Mz1LmPRKHkDPMJlAKuL7oeoWRps5teXOTpl9gjlJASPnCwH1rzarM6csihlbeAHDz/v5yY1ORu9t2SYeeaD+dg==",
+        "shasum": "32957b68995d7d7083aa93b05356e95a83a1c30c",
+        "tarball": "https://registry.npmjs.org/07_elliot_module/-/07_elliot_module-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 303,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJcPVo2CRA9TVsSAnZWagAAhUIP/23asg+McSaAlwZZAKVG\nFkYPhDGhrWCSL7bZxu9bv+zA1Nbl2anCon6SKkb1llnsNLDuNmAZs5AJMik6\nJx9GLZehtknt5Iq3ovcO9x7rl4pO/4e4VyiF7gQAplIt3bzFYR4EHqh8OWIg\nAczeJx98LUiwLM48NDw87xkqC7pkvrbNo51G+S0yLlffhAtzT3WWsSf9797L\n+jJ0cw9zkDNqQyQsAj6zJT1GrtEWSb9+b1q3ObDYe1f3urkgd9EaWpasc7Nz\nk1gwJvMLl77o9aWFus72Wjhsrc8vaQVZFkMzkvR6lVWzUUl9CNvdUQR6EIfI\nVy1vdXO+J658ULpnrLPeqkg/V2IP1yFYZmX5JMlSjDoH0ZSD9xkDgnCMgvdk\nlgqEsaj1icFFdB9ENiU/7cOvWtGYNdQtyYBHmFvn6NLrKb+grrEOriRheKCf\nAOTm8ouyYhM3uZrOaGoq9jSCpsS7E9gJwSXqWygdfdMyqsoolruhOtn3t7Rn\nye8nOC00m7HzId/PmQlwEYoHCSCgyaE9VSEWT13KAyZUW0pjaNwLzFOVv5ii\n8CvF+S9hSunCo6TJoxn7u+qkIIZhxQ+kXGIbsA2EoMHlNgC3tNQz53091emV\nRno3fkYxzclxnaz30BxDwHMvL3zy0s7D+Sq6MPiR2QqYMeObsbU4iRhdSoPV\ndK07\r\n=2XPO\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDj6PNtwzH2Vo97uAx1IFUIqN+UMLJduNEHIDay8p+J2QIgNIc1VB9RpWQFUJF8z081jaPN/gO0l5gw2uWBWEgPue0="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "elliot_j",
+            "email": "921590274@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07_elliot_module_1.0.0_1547524662289_0.088556368305446"
+    },
+    "_hasShrinkwrap": false
+}

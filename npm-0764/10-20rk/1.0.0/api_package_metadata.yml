@@ -1,0 +1,45 @@
+{
+    "name": "10-20rk",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10-20rk@1.0.0",
+    "_nodeVersion": "16.11.0",
+    "_npmVersion": "8.0.0",
+    "dist": {
+        "integrity": "sha512-l6EDs/vxOtlCccdn1FYY4ROD9Atx8rsmGY01QXR35vg8Ppl+THTPGpUCbNLMySzMZpC2IWFUufPzyST+Uw0ioA==",
+        "shasum": "8eb7ce79b969f76f23377c7a86d12c1b576fbf8f",
+        "tarball": "https://registry.npmjs.org/10-20rk/-/10-20rk-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 349,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhueNhCRA9TVsSAnZWagAANGYP/0MzaUZQVRJuI1NjUIQ2\nqV4rmajwFAqVycoqir6vuJifDcPTo4PwjofrXkRSq8jZr9ZgnnOWw2DtMjU1\n2uZcpE1TJdrihqyg9ReZvVqDOSQx3ue6899008iMtZ6BGGpX56Xukjb7VxjD\nIf3hCHm50oB91Vl7Zofufknc5FImtm6fOOqq7Q5NHNFIR6LkpV0mbyLC5Buk\ns+vFkD+aZJc/E+EJVzYCot6/qodWQsnv6+F997iw27q5CfVD6zxSwN8pTc7Q\n4ybiqFNoFiSr4oDKEpTrvxMB7kM8eyrNvBKeumzlYuVpLRdRBoiVG7ymVqwG\nntaf9Eg2nTXsclp+BC/S6jJ+dyyg0PCGDRwmsJPFN7xaEGXepQ+YIfTItwqd\n/ri2X4vdyexgpi4kyirysn/oiE6bs53gVF7nDofXIc7FSjG2FxQFG1JMs6J8\nofEBv6B1tzwVCXKO8ru9AlxUy9TkNXleBT5ujJBzk+QIh7kJSrjaOz9MJc4A\nqBimuFppg2sc7AbimXl5qVvtmO6dtKNieCdONYRN4ssxhT6yBiqNTZ5mqYfq\nHd92ieZ8cnWGAFqZOMNmuihLJMxv3oWfSe6cfTaF/RsTL4Sf6xswMV2iOhOG\nLIsKluZcRwnPz+LgW+Gd6ZtJntvKBdy3yNgMHTZdVQ8wMXdq2U8+rB5m7NVv\nzGSJ\r\n=Djkr\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAO9g+8L6ywijdc452/1oWFIW7Qc+sUZqZwXsBpRWounAiEA/0n/2O1dj4bmD7nbhcKMdgRe6DxeWgk9hg+HipK8SNw="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "liubo1",
+        "email": "375621391@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "liubo1",
+            "email": "375621391@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10-20rk_1.0.0_1634688590673_0.1514353662568091"
+    },
+    "_hasShrinkwrap": false
+}

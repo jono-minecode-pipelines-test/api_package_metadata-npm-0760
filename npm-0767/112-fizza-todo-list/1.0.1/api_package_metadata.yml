@@ -1,0 +1,56 @@
+{
+    "name": "112-fizza-todo-list",
+    "version": "1.0.1",
+    "description": "toDo list",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "bin": {
+        "112-fizza-todo-list": "main.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.2"
+    },
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "_id": "112-fizza-todo-list@1.0.1",
+    "gitHead": "2cfe65c08a4fcda0f46fb03151854f19263b512f",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-/mmxDQ5iJTsRikXhqnqmXXiRx6V/8ANrHU5NrPtCaki37MmN7y3nvpKF2wAyTb+rFGj3oW44BCUF1V9N/KMudA==",
+        "shasum": "4a85149f43d75babcfab996059fa117da69f101e",
+        "tarball": "https://registry.npmjs.org/112-fizza-todo-list/-/112-fizza-todo-list-1.0.1.tgz",
+        "fileCount": 5,
+        "unpackedSize": 16950,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCrNl+wRXXtiUaOqEE2EgL/xA2r0p2aaP96No0Y45tGrwIgYdBJKxtTyvwAOiQqsG8tVFbPboS9tAPEU547lCl+HrE="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "fizzajaffri456",
+        "email": "ummefizza456@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "fizzajaffri456",
+            "email": "ummefizza456@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/112-fizza-todo-list_1.0.1_1711942364257_0.576234400146169"
+    },
+    "_hasShrinkwrap": false
+}
