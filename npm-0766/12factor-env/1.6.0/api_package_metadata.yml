@@ -1,0 +1,82 @@
+{
+    "name": "12factor-env",
+    "version": "1.6.0",
+    "keywords": [
+        "environment",
+        "env",
+        "validation",
+        "12factor",
+        "secrets",
+        "kubernetes",
+        "docker",
+        "constructive"
+    ],
+    "author": "Constructive <developers@constructive.io>",
+    "license": "MIT",
+    "_id": "12factor-env@1.6.0",
+    "maintainers": [
+        {
+            "name": "pyramation",
+            "email": "pyramation@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/constructive-io/constructive",
+    "bugs": {
+        "url": "https://github.com/constructive-io/constructive/issues"
+    },
+    "dist": {
+        "shasum": "475608ea4e7e2db399c5842b422e7558d2b6339d",
+        "tarball": "https://registry.npmjs.org/12factor-env/-/12factor-env-1.6.0.tgz",
+        "fileCount": 7,
+        "integrity": "sha512-+lbh7XsjVNSy9Ncgdcnp9f3+mqLbx/gx0zTtauVn/joecjKg2rnuQrQq3HnWPWzh2PpFFzS8NQ9dAM3E1l5ZvA==",
+        "signatures": [
+            {
+                "sig": "MEUCIQCIlwPI/jvsZ9v1ElpriXtfxWir1sXVLwGS1DrM3fUy1AIgDA6PNx0qgco/SY+40NNLeusW7VZcEZ/qCDpAosDNEcw=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 26292
+    },
+    "main": "index.js",
+    "types": "index.d.ts",
+    "module": "esm/index.js",
+    "gitHead": "b8ed57a447cd71b93094edf362e72b94801e5f3a",
+    "scripts": {
+        "lint": "eslint . --fix",
+        "test": "jest",
+        "build": "makage build",
+        "clean": "makage clean",
+        "prepack": "npm run build",
+        "build:dev": "makage build --dev",
+        "test:watch": "jest --watch"
+    },
+    "_npmUser": {
+        "name": "pyramation",
+        "email": "pyramation@gmail.com"
+    },
+    "repository": {
+        "url": "https://github.com/constructive-io/constructive",
+        "type": "git"
+    },
+    "_npmVersion": "lerna/8.2.4/node@v22.13.1+arm64 (darwin)",
+    "description": "Environment variable validation with secret file support for 12-factor apps",
+    "directories": {},
+    "_nodeVersion": "22.13.1",
+    "dependencies": {
+        "envalid": "^8.1.1"
+    },
+    "publishConfig": {
+        "access": "public",
+        "directory": "dist"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "makage": "^0.1.12",
+        "ts-node": "^10.9.2",
+        "@types/node": "^22.19.11"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/12factor-env_1.6.0_1774504769463_0.813072598513277",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

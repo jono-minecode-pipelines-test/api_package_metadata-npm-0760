@@ -1,0 +1,82 @@
+{
+    "name": "12factor-env",
+    "version": "1.6.2",
+    "author": "Constructive <developers@constructive.io>",
+    "description": "Environment variable validation with secret file support for 12-factor apps",
+    "main": "index.js",
+    "module": "esm/index.js",
+    "types": "index.d.ts",
+    "homepage": "https://github.com/constructive-io/constructive",
+    "license": "MIT",
+    "publishConfig": {
+        "access": "public",
+        "directory": "dist"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/constructive-io/constructive"
+    },
+    "bugs": {
+        "url": "https://github.com/constructive-io/constructive/issues"
+    },
+    "scripts": {
+        "clean": "makage clean",
+        "prepack": "npm run build",
+        "build": "makage build",
+        "build:dev": "makage build --dev",
+        "lint": "eslint . --fix",
+        "test": "jest",
+        "test:watch": "jest --watch"
+    },
+    "dependencies": {
+        "envalid": "^8.1.1"
+    },
+    "devDependencies": {
+        "@types/node": "^22.19.11",
+        "makage": "^0.3.0",
+        "ts-node": "^10.9.2"
+    },
+    "keywords": [
+        "environment",
+        "env",
+        "validation",
+        "12factor",
+        "secrets",
+        "kubernetes",
+        "docker",
+        "constructive"
+    ],
+    "gitHead": "baae875effd00af36577612c861d0f6f9a1a792a",
+    "_nodeVersion": "22.13.1",
+    "_npmVersion": "lerna/8.2.4/node@v22.13.1+arm64 (darwin)",
+    "_id": "12factor-env@1.6.2",
+    "dist": {
+        "integrity": "sha512-U4EO6sy9Cc6h1ST3hhLD2rc2s4LERxProove3XZ52rMq2rTo5uTKWNKwD2OYDUwqNij+p5SgjmpPO6L/Gqtizw==",
+        "shasum": "d0bfbfbc554771acf385dee0c6c3bb1fa836100f",
+        "tarball": "https://registry.npmjs.org/12factor-env/-/12factor-env-1.6.2.tgz",
+        "fileCount": 7,
+        "unpackedSize": 26291,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIGX/+3lI9wNiESHsa7v2KCvaDfXm4gTu4aEJS8acLqv1AiEA/htqWmpG5wkbr3d+/X27ds9/yvBBjLPL/srqiNPohVc="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "pyramation",
+        "email": "pyramation@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "pyramation",
+            "email": "pyramation@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/12factor-env_1.6.2_1774651516405_0.06337580191583636"
+    },
+    "_hasShrinkwrap": false
+}

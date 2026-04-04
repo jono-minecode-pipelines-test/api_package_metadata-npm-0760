@@ -1,0 +1,82 @@
+{
+    "name": "12factor-env",
+    "version": "1.1.0",
+    "keywords": [
+        "environment",
+        "env",
+        "validation",
+        "12factor",
+        "secrets",
+        "kubernetes",
+        "docker",
+        "constructive"
+    ],
+    "author": "Constructive <developers@constructive.io>",
+    "license": "MIT",
+    "_id": "12factor-env@1.1.0",
+    "maintainers": [
+        {
+            "name": "pyramation",
+            "email": "pyramation@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/constructive-io/constructive",
+    "bugs": {
+        "url": "https://github.com/constructive-io/constructive/issues"
+    },
+    "dist": {
+        "shasum": "fcdf1f142e82d154de35644726417878f301050d",
+        "tarball": "https://registry.npmjs.org/12factor-env/-/12factor-env-1.1.0.tgz",
+        "fileCount": 7,
+        "integrity": "sha512-LQDEquBFj5Ndqm+7kNxB8fBjxg4VrOtM+Uwf71uyY4Anxy77DH0SzyBmLIW0A+fpB3MTcg7BEFreD+tM2nm9mw==",
+        "signatures": [
+            {
+                "sig": "MEQCIAtxiEbgVPGT39lnyFVQyRuX++OvQLlbZwz6XTM/WkV5AiB5RgI5JGsc45RxHlkpaNlJ8WErV40kEopLMoSC3N7rkQ==",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 26309
+    },
+    "main": "index.js",
+    "types": "index.d.ts",
+    "module": "esm/index.js",
+    "gitHead": "048188f6b43ffaa6146e7694b2b0d35d34cb2945",
+    "scripts": {
+        "lint": "eslint . --fix",
+        "test": "jest --passWithNoTests",
+        "build": "makage build",
+        "clean": "makage clean",
+        "prepack": "npm run build",
+        "build:dev": "makage build --dev",
+        "test:watch": "jest --watch"
+    },
+    "_npmUser": {
+        "name": "pyramation",
+        "email": "pyramation@gmail.com"
+    },
+    "repository": {
+        "url": "https://github.com/constructive-io/constructive",
+        "type": "git"
+    },
+    "_npmVersion": "lerna/8.2.4/node@v22.13.1+arm64 (darwin)",
+    "description": "Environment variable validation with secret file support for 12-factor apps",
+    "directories": {},
+    "_nodeVersion": "22.13.1",
+    "dependencies": {
+        "envalid": "^8.1.1"
+    },
+    "publishConfig": {
+        "access": "public",
+        "directory": "dist"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "makage": "^0.1.12",
+        "ts-node": "^10.9.2",
+        "@types/node": "^20.12.7"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/12factor-env_1.1.0_1770616495658_0.9179645482480245",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

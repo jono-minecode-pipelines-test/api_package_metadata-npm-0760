@@ -1,0 +1,57 @@
+{
+    "name": "12pa4r-countdowntimer",
+    "version": "1.0.0",
+    "description": " It is a Countdown Timer Project",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "12pa4r-countdowntimer": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Sheryl Peter"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "date-fns": "^3.6.0",
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "12pa4r-countdowntimer@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-zgpiURc3N4VAlRzh/UWnu9fy/+DuAKgCU3P23AWb2x8TljJc7DA1kXTDbiPPar4W5uSlr6pp/HIr8tYWOC/+KQ==",
+        "shasum": "7e5b8cc4f49e315ad245aca23fe971960dba9647",
+        "tarball": "https://registry.npmjs.org/12pa4r-countdowntimer/-/12pa4r-countdowntimer-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15336,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFIwsifFYXGiRWoUY0aQXLkqLpbHYqwwDR413wq51+8OAiEA83306u3l7od9P4RRV6Qters1Er0v17SaFYGii2gJqi8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sherylpeter",
+        "email": "cherylpeter901@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sherylpeter",
+            "email": "cherylpeter901@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12pa4r-countdowntimer_1.0.0_1723451011645_0.3412599900925335"
+    },
+    "_hasShrinkwrap": false
+}

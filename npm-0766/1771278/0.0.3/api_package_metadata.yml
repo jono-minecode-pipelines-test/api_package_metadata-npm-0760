@@ -1,0 +1,49 @@
+{
+    "author": {
+        "name": "analytalica"
+    },
+    "name": "1771278",
+    "description": "Echoes a given file",
+    "version": "0.0.3",
+    "repository": {
+        "url": "https://github.com/analytalica/1771278"
+    },
+    "main": "./lib/1771278",
+    "bin": {
+        "1771278": "./bin/1771278"
+    },
+    "dependencies": {},
+    "engines": {
+        "node": "*"
+    },
+    "gitHead": "e28521a0f58d8f230fe081508920bad471a6eae1",
+    "bugs": {
+        "url": "https://github.com/analytalica/1771278/issues"
+    },
+    "_id": "1771278@0.0.3",
+    "scripts": {},
+    "_shasum": "942e9cf552b4c144580db04475192a0cd98be44c",
+    "_from": ".",
+    "_npmVersion": "1.4.21",
+    "_npmUser": {
+        "name": "analytalica",
+        "email": "analytalica@gmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "analytalica",
+            "email": "analytalica@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "942e9cf552b4c144580db04475192a0cd98be44c",
+        "tarball": "https://registry.npmjs.org/1771278/-/1771278-0.0.3.tgz",
+        "integrity": "sha512-EmrgyPaeKy9SG4+JBbGyaCyFdlLDs2xsqd96cIsX50CRfoxPxzwCPS9S1Nh9VpsDRGo7lg7D2Je4cDWwqPHa8w==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGYvuJBL181Go+TdEtBACqN1mEIZ5BuRzVgYzzheWazEAiEAp8Ib65vAgGjW2JJacqF2kVMJD75+p9sx0xOV92hmsv8="
+            }
+        ]
+    }
+}

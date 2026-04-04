@@ -1,0 +1,99 @@
+{
+    "name": "12factor-env",
+    "version": "0.1.0",
+    "keywords": [],
+    "author": {
+        "name": "Dan Lynch",
+        "email": "pyramation@gmail.com"
+    },
+    "license": "SEE LICENSE IN LICENSE",
+    "_id": "12factor-env@0.1.0",
+    "maintainers": [
+        {
+            "name": "pyramation",
+            "email": "pyramation@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/pyramation/12factor-env#readme",
+    "bugs": {
+        "url": "https://github.com/pyramation/12factor-env/issues"
+    },
+    "dist": {
+        "shasum": "b9005f31276d138b78ec010c07e13debb7e091e7",
+        "tarball": "https://registry.npmjs.org/12factor-env/-/12factor-env-0.1.0.tgz",
+        "fileCount": 5,
+        "integrity": "sha512-4SaHhlxwOSizIK5P/14r7V7HxcHmip1fpX2HEToV7NpLWVDkI+eb+nskkq5F0XzC5bq2vhzpIAHQwZVeEibZLg==",
+        "signatures": [
+            {
+                "sig": "MEYCIQD1xU6XjusGlDZy7vrOLu7K31zP5lB4nLdOZDEpZGl2YgIhAJ+mLbD6XEG1DrD6h6cZZnnznS6/VDU4MnSLmjVgya0d",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 12601,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfvEZVCRA9TVsSAnZWagAAWIoP/2Sm1hLYSNJHQBrmRthV\nxAlG1gzLv//yBhNUjVGOQM5nnrLo3WOXhS9+wKFRWCUmefw/CQTKNhmCIqp3\nb9fIlT0M6cxf59BgO8VRmn7Y+dak2qz7mhAM5F4OnzKJlvHLfRCphyao+Mth\n0QrpKKIw79eI40yMe+zVVgCECpeQR2P3O8BeXoj5FdAJNaDrb4kdtvFnHyie\nmYJsqmHOnrOBvMRk2LMQK5dDbFJuT8wwD440zdv9xSDRs5kDm7GP12DOipho\nhj/mI6AmRSW1zc8wwUsg/9uW0QZ6+xv1RONI/0sUwaBjtBRSSv8jMth0/n3c\n12rzOAtcaFRdAIA4heBTo8X2rix9q500JXMKkUCGNjz0olUzHTFgUdI5gO6s\njnHKD3+oVkpWvjSRWjiNWRa41lEf6gA3d+3bggMre159Dvs1OqkmvtEKboV4\nSIT9u44/Wci0TQOgy7pxnfHKTlu5iWUPFxTT+ctST3nPfwN4DBbwuh/zKfaL\nbixFcu27TcmBG03uRS9Bceynd5FJ1aQs9EnVUT1CtFBIHJQSb/I5C2aAWPG0\nNITyTCWnKoFldFEr3BvGMEk6Ck0XV5VxQTmhd/R2lgzKh1QQkiEb2mRhmVIB\nsj0BqE8cdH7wC3wV3NEsgHNP7H7X7kdTdmVOH4FmX8IuaUHfVmeQFC2/WpFL\nyw5W\r\n=80fa\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "main": "main/index.js",
+    "module": "module/index.js",
+    "gitHead": "bce7c4081f1d2072aeb139f3efacf640aa72d034",
+    "scripts": {
+        "dev": "cross-env NODE_ENV=development babel-node src/index",
+        "lint": "eslint src --fix",
+        "test": "jest",
+        "build": "npm run build:module && npm run build:main",
+        "watch": "cross-env NODE_ENV=development babel-watch src/index",
+        "build:main": "cross-env BABEL_ENV=production babel src --out-dir main --delete-dir-on-start",
+        "prepublish": "npm run build",
+        "test:debug": "node --inspect node_modules/.bin/jest --runInBand",
+        "test:watch": "jest --watch",
+        "build:module": "cross-env MODULE=true babel src --out-dir module --delete-dir-on-start"
+    },
+    "_npmUser": {
+        "name": "pyramation",
+        "email": "pyramation@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/pyramation/12factor-env.git",
+        "type": "git"
+    },
+    "_npmVersion": "6.14.5",
+    "description": "12factor env vars and secrets",
+    "directories": {
+        "lib": "src",
+        "test": "__tests__"
+    },
+    "_nodeVersion": "12.18.2",
+    "dependencies": {
+        "envalid": "^6.0.2",
+        "@babel/runtime": "^7.11.2"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "jest": "^24.5.0",
+        "eslint": "6.8.0",
+        "prettier": "^2.1.2",
+        "cross-env": "^7.0.2",
+        "@babel/cli": "7.11.6",
+        "babel-core": "7.0.0-bridge.0",
+        "babel-jest": "25.1.0",
+        "@babel/core": "7.11.6",
+        "@babel/node": "^7.10.5",
+        "babel-watch": "^7.0.0",
+        "babel-eslint": "10.1.0",
+        "jest-in-case": "^1.0.2",
+        "@babel/preset-env": "7.11.5",
+        "regenerator-runtime": "^0.13.7",
+        "eslint-config-prettier": "^6.10.0",
+        "eslint-plugin-prettier": "^3.1.2",
+        "@babel/plugin-transform-runtime": "7.11.5",
+        "@babel/plugin-proposal-class-properties": "7.10.4",
+        "@babel/plugin-proposal-object-rest-spread": "7.11.0",
+        "@babel/plugin-proposal-export-default-from": "7.10.4"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/12factor-env_0.1.0_1606174292509_0.6480614093963828",
+        "host": "s3://npm-registry-packages"
+    }
+}

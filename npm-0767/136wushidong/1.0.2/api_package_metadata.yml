@@ -1,0 +1,42 @@
+{
+    "name": "136wushidong",
+    "version": "1.0.2",
+    "main": "test-btn.es.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "136wushidong@1.0.2",
+    "_nodeVersion": "18.18.0",
+    "_npmVersion": "9.8.1",
+    "dist": {
+        "integrity": "sha512-pGB6WzdOdMjuPVJZdAgQwqJBAr2Ue/0wQorG13Bg9/p7EbQhFESxYfDhc7lrp3c3g3KB4AmRW1oPrUBj0jiVDw==",
+        "shasum": "72e5e95e1856def8320a0bc2d5af3805fe50221e",
+        "tarball": "https://registry.npmjs.org/136wushidong/-/136wushidong-1.0.2.tgz",
+        "fileCount": 5,
+        "unpackedSize": 4369,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDfYpl9slRVuOPATpH14Ql7RZou1qn/6Zy0aQgyn+ccggIhANolmtXDFHrInOYzDM77NOLvn6+YIoNDs2L9L4uz3tCR"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "0758wsd",
+        "email": "qqq282580530@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "0758wsd",
+            "email": "qqq282580530@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/136wushidong_1.0.2_1700027096296_0.9134032286594045"
+    },
+    "_hasShrinkwrap": false
+}

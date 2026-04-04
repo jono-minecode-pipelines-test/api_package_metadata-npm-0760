@@ -1,0 +1,55 @@
+{
+    "name": "13-atm-machine-npx",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "13-atm-machine-npx": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.11.30"
+    },
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "_id": "13-atm-machine-npx@1.0.0",
+    "gitHead": "078e038a6ab6ec37372faff90af726df3088f123",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-B6mIrsqV4hRgki8lHAht8U1uavPI9aM/0hALxZJmoULUK7Vs9HrF0TkZ4OhTRyoYA9DDaPARYVeHSt/RKwyDag==",
+        "shasum": "1bfa2ddebc094e47e71e888e61b4247c284ec3a9",
+        "tarball": "https://registry.npmjs.org/13-atm-machine-npx/-/13-atm-machine-npx-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 19831,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCm2vBLhSeszVLLC/rOvQXvHEqGceWuA5n26M3ULzPPRAIhAI2VtvwuV4HlSF9hhGwqQ2kGhIaB46ZMPuqpDjOV38FO"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aftabhussainshar",
+        "email": "a03003132335@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aftabhussainshar",
+            "email": "a03003132335@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/13-atm-machine-npx_1.0.0_1711097813514_0.7256833966994416"
+    },
+    "_hasShrinkwrap": false
+}

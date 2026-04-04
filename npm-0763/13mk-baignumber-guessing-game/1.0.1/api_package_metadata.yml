@@ -1,0 +1,56 @@
+{
+    "name": "13mk-baignumber-guessing-game",
+    "version": "1.0.1",
+    "description": "this game helps to guess a number ",
+    "main": "game.js",
+    "type": "module",
+    "bin": {
+        "13mk-baignumber-guessing-game": "game.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "\"memona\""
+    },
+    "license": "ISC",
+    "dependencies": {
+        "enquirer": "^2.4.1",
+        "inquirer": "^9.3.2"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "13mk-baignumber-guessing-game@1.0.1",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-a2TEOMjNbUvr9/bLKgsDZ36PXMgk3Fn9rEjK4lBeJ5U0f6b4EEfKuBp5043+OPr67MIHr1YVZgFXBonGRR1Ljg==",
+        "shasum": "df0f201f8df8ba7f910a7b3540ee2b469fb437cb",
+        "tarball": "https://registry.npmjs.org/13mk-baignumber-guessing-game/-/13mk-baignumber-guessing-game-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14278,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDTE6FvriJQoy2h4Skr3vsHzAsDcnZzqAKtPw0ntYcy7gIgSkvmOaD+RG4Y36lpi81D3LXiR1xwO4c0Bso8W4UZPx4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "m10k",
+        "email": "memonakhurshid10@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "m10k",
+            "email": "memonakhurshid10@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/13mk-baignumber-guessing-game_1.0.1_1720287508196_0.5672306406624423"
+    },
+    "_hasShrinkwrap": false
+}
