@@ -1,0 +1,50 @@
+{
+    "name": "01_use_npm",
+    "type": "module",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^0.27.2",
+        "moment": "^2.29.3"
+    },
+    "_id": "01_use_npm@1.0.0",
+    "_nodeVersion": "16.15.0",
+    "_npmVersion": "8.5.5",
+    "dist": {
+        "integrity": "sha512-RiXcUSDwg70B8hdjMeYooRRNUVhMeKAnlxBmwnQKIaxkDb/ek2Tfaj12e9CrwOUyLaqqp4KdLv0fAlbkQlXB0g==",
+        "shasum": "01264354fea835fee6310b6b454ede18c7c0efcd",
+        "tarball": "https://registry.npmjs.org/01_use_npm/-/01_use_npm-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1962,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHj4pq85jVISaNaYqo+rSMe/tdYfkzve6ZptPQERR5W4AiAqtpJ5/xDkn1I7/xdy/5SbZUy13sMXc3jyrT/fso3bmA=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJid3q7ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoEZg/+N4Mf35oNpc8csKTbkoeCOo7Zebwc9M0i4yywvLMJ3MfKzggn\r\nDqv/rt9x7kvGYvDfkUvJAgLwz12kY/TFRpB1jV3qhBtFKqHHhNhRUa23Bq25\r\nlDGZ8sSRJwWyyF4QD1AImoj2icJIGFnKqvvilqa8RUqwD6SVxRP3Y62kqh0I\r\n2fBaUjxE0+UJI3rLZJ9WK+ODYe8qk9SUw3cVxMsJAq090kr5XNrTQPuEt2oV\r\nzksIshrGJpJ5R2xevdx7RpUE2aGTP7ZghNfsO88XZNtJoAMNTo8TWE+xgujr\r\nSKuF1vDIkKbcUiNqZt+gWJK48plla8KkTpg+5UcCace3YRgQYxsK5JyX1VeY\r\n3gpNfHeMu7NGEkEqhXKDDOifSt0NCCQCUp6rLd4b3fT3jlzvlGuJk/x2EjQ8\r\nSKIX9Q/Nx0pUChJJaCexGArZVW/HS8CiNIDnzJP5AlMOgJ+NQ28sCAskFpeU\r\nO/30npmBZbvbeBdUz6NVpVnD4QcFyQUKqKqQ5pj+HlCyUwqZeeTieTMBq9ue\r\nNK9edBhlHGqxyqihsg+PdZ7A0hp3ZXRbUv80DVh3Xv6MsqO74qqC5huj+3XC\r\nbmrXZ2zcYXOfC9pqKl+ruYZq1B5DX0Ud5K3LH7yDMPwAVO2Y+YiSsf0/E4+U\r\nNLSaLWmOU8MjbpmUO60JKwkuUQC6yvzdsNE=\r\n=91Vv\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "angel_y",
+        "email": "571389325@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "angel_y",
+            "email": "571389325@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01_use_npm_1.0.0_1651997371313_0.6071870250589595"
+    },
+    "_hasShrinkwrap": false
+}

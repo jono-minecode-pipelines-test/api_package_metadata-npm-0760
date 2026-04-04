@@ -1,0 +1,54 @@
+{
+    "name": "00trivia-quest-choose-the-correct-answer00",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "00trivia-quest-choose-the-correct-answer00": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "clipboardy": "^4.0.0",
+        "inquirer": "^9.2.20"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "00trivia-quest-choose-the-correct-answer00@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-2l6LSVSNeSXEFSqf1dqBeEbFdnEL4bTTQGYjlOjo/lyLUER7TWgCy0gEc5Xuw1NxGta+ueC9Wz6yBF9B1javUQ==",
+        "shasum": "b4f8e0595e38731437321ec07a23b7cbba27d026",
+        "tarball": "https://registry.npmjs.org/00trivia-quest-choose-the-correct-answer00/-/00trivia-quest-choose-the-correct-answer00-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 20536,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCr/0AtEXBS93vj4CWPcO5Vqcw7E9hiLvkbmee3DSqwqAIhAPJaULdnzeFj7V5bkpAutbmEsrhfyWENJoY4LWrHBUlK"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "haniarizwan227",
+        "email": "haniarizwan0046@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "haniarizwan227",
+            "email": "haniarizwan0046@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00trivia-quest-choose-the-correct-answer00_1.0.0_1714242424673_0.049816811322178634"
+    },
+    "_hasShrinkwrap": false
+}

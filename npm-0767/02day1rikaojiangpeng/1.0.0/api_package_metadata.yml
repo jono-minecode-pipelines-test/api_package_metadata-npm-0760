@@ -1,0 +1,45 @@
+{
+    "name": "02day1rikaojiangpeng",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "02day1rikaojiangpeng@1.0.0",
+    "_nodeVersion": "12.14.0",
+    "_npmVersion": "6.13.4",
+    "dist": {
+        "integrity": "sha512-+v0kUG+B5wmjz7KKM3b912iDGSiTnUsmqCerT5DLoEsLtbC0S1qp/lyJg6f4Psw9DWLKiI44DpmrYqHFbkA6hw==",
+        "shasum": "538443a79600c018910d40e1ebd936db09a3d942",
+        "tarball": "https://registry.npmjs.org/02day1rikaojiangpeng/-/02day1rikaojiangpeng-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 343,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfMzwHCRA9TVsSAnZWagAAWVQQAKKDcPsqiLhv262k6S+K\n/5VGZUF2gU4aWh3ocB7t4rWTktPMDbfEpzdvocQoEeHQVdh26E8ke3xyBIbh\nSph41b70cgtaPf15MfkVmxIK+CLhtAycC18ZejgK0AXuvG/7R03gZF1yYcWk\ncCChemH7iANWxU4RAeqUrMjd9Rus7HRwD04L84ENwYLA982Nm6Hb9U1Cm2cv\nmRoXaLnBKby4M2UTbSjy1QqD1xXn/sQ1uFT7RXgUcQ6bJk8lSGRy4Rb70Jal\n/VVh3935SLkwzXN+Jf+Nxx0TmH0RZn2wb2HMY8HWMMXbuFlBiWAQ68vCx0pg\nqYWAt6kEbbCzVZSasPqoCvQ6DlXkcmSgGoUteoPvL17/BBDB7ehXl4llHRT8\nxMZLAUJj8VxD39DH/1GQxscU/WNp+waey5UnuPzZaNLZNtOr1s0lVh413Ym1\n032jH6MAXFFjITFtyY1SwbPjIWaT7QuZYfLboX0VfNUKokOd5hi4mawgI5Ki\naQ7PTbgDHmHT3YIWJvx/wFdp5MER0+dC712gkmcHgCujo1oCS2BCtuTfPTHk\nC51OFKhYIt2M8jLj9FbY5hO2yf9cnJZkAibBYS7Slhk4wUCkLbxSpaa68BPz\nmlkwrl91wPtwCsT+HlzvuskwlLhhX/pY4wtQ3MZ4K9d56F3IbLcdKxjaXnJf\nieP+\r\n=Kmac\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCqzU38ffxTjpe3PmMjYGQp1uwI2DytE1FC8nVaiziHFwIhAOrhogrFrzIM931ePPDVMTQg3cHDVSo+RYMNercsmyTk"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "jiangpeng_sun",
+            "email": "1633015191@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "jiangpeng_sun",
+        "email": "1633015191@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02day1rikaojiangpeng_1.0.0_1597193223116_0.287195872893645"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,51 @@
+{
+    "name": "01_use_npm",
+    "type": "module",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^0.27.2",
+        "ldx_utils": "^1.0.0",
+        "moment": "^2.29.3"
+    },
+    "_id": "01_use_npm@1.0.1",
+    "_nodeVersion": "16.15.0",
+    "_npmVersion": "8.5.5",
+    "dist": {
+        "integrity": "sha512-aZx5Ry2SFXCLxvSbWL5RzoHBFEBckGRE8mtRx5G9/mzlVTmFvezP1RDDskJGTmW9496oZyYe7mmP3O3XHHQK7A==",
+        "shasum": "7bdece113934a7d9faae54505fb39490a26ce841",
+        "tarball": "https://registry.npmjs.org/01_use_npm/-/01_use_npm-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 2176,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFM2j6BdinU2TBT5GgDoiDnM4Xd6q+ICUDs/AkdYEG3dAiAPJFUhE2rYHu2jXoW33fgndfTeVLCy4YHEQU4DDR3zLA=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJid4i1ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqLCg/8C248YbqNzA8FKE0wx+RzotevFQP8+pAZtD49g/GEGQeIrzQn\r\nafNTw1+tVJ5YXH+7ZtK46G0DLIq0V9QlYsmUHBiHYntYd/qDLycnE7ZMc2Il\r\nrXpyvhmxD/JMBdNqdCRETunUpd4fP/foBmCjRIzoTAmsfkbKUWWfpVhmWdM3\r\nO5Gdq+/axJSu7VLfNkBah+4b5YrwOFJ9RepAqS+oBrpiVwb+uQl+ckhPKtKk\r\nFjgl4je7fxPgWdIm+K1YGxMGziPB52IekbNLDKcPP3oqGwjzAnzuEgNgdyff\r\nujR1NVUE6y9x28UhW1ZnyQzQMVoQ1EKBaZOoP19pTeg9h1E6crBQESWzP52D\r\ngh+l8+f8B+tVXkIiV8YECFb+Pbgznpa4F3ayoePNEp+mlRwhZNmROiKBvWwA\r\nQjQavYlwtlFLimXmhJTKKQKHJ40EuTeTzpiPCYOy4sU52fyqTGNOOPc6u4G6\r\nBp1giTMP48fNxzm/hhxIyxbKAtarOIz8Cp1ooUaqaE3ynJqJcKavECNr763Z\r\nUprDZA8+LGxmAk6iB5fMlOTi3/niU6U+jVWNOMxyxOBV1yQnYr0Y+po2xDwX\r\nqovWdbAxxliQoCcegrZ+P9V+g2CrZTUj3PaW4J4O0pETqWPoDtGh2v3UUTsu\r\nei8ysI6jo7D75P7R1CKnOsnYz4D06Tq6vfM=\r\n=1wTj\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "angel_y",
+        "email": "571389325@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "angel_y",
+            "email": "571389325@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01_use_npm_1.0.1_1652000948928_0.8939336740187569"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,41 @@
+{
+    "name": "03-24",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "03-24@1.0.0",
+    "_shasum": "b64b562ab21e38ad959e07c5ef5f16a90224fb5d",
+    "_from": ".",
+    "_npmVersion": "3.10.3",
+    "_nodeVersion": "6.3.0",
+    "_npmUser": {
+        "name": "dxh4312",
+        "email": "dxh4312@163.com"
+    },
+    "dist": {
+        "shasum": "b64b562ab21e38ad959e07c5ef5f16a90224fb5d",
+        "tarball": "https://registry.npmjs.org/03-24/-/03-24-1.0.0.tgz",
+        "integrity": "sha512-uIAILO8RGnfYCS+AZE3nZwFfhJIVB1Z3nzgmHJu5Kwu1sfJr/KGKoxHy+jV6jIiuRuYNj8mWzKWrfZsBjY+yeg==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFhxHriL/LNEZ6OM80JtCqRhWBcFie9sdg9O7pWAFXvaAiEAnadqFe0NkzewjywK9ef24G4U+OhKZuXYVx4jpRb9CnE="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "dxh4312",
+            "email": "dxh4312@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-18-east.internal.npmjs.com",
+        "tmp": "tmp/03-24-1.0.0.tgz_1490332390039_0.4881087236572057"
+    }
+}

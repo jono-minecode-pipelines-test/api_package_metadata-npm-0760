@@ -1,0 +1,54 @@
+{
+    "name": "03-three_basic",
+    "version": "1.0.0",
+    "description": "three\u57fa\u7840\u77e5\u8bc6",
+    "main": "index.js",
+    "scripts": {
+        "dev": "parcel src/index.html",
+        "build": "parcel build src/index.html"
+    },
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "parcel": "^2.5.0"
+    },
+    "dependencies": {
+        "cannon-es": "^0.19.0",
+        "d3": "^7.4.4",
+        "dat.gui": "^0.7.7",
+        "gsap": "^3.9.1",
+        "three": "^0.137.5"
+    },
+    "_id": "03-three_basic@1.0.0",
+    "_nodeVersion": "16.13.0",
+    "_npmVersion": "8.1.0",
+    "dist": {
+        "integrity": "sha512-xxvO+nTaJtXIgF1BWHo649VgtETPAQ9vBFwUzEOWwVH1Czg2EqrFMdYUuEe36AMhDzNRhA0R6ulY1YLdSOE5nw==",
+        "shasum": "a7a9548983f34576257c45203dce9832f8b06f77",
+        "tarball": "https://registry.npmjs.org/03-three_basic/-/03-three_basic-1.0.0.tgz",
+        "fileCount": 14,
+        "unpackedSize": 131420891,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEJfBazAlfrcoWuwkQLWBrOPTKN1TEHrVtsVKLn4O4fjAiAejmEOMU/78hwjUZDZI2qu/I7a+PN3/LkfX4kjJ8lHBg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ivanfan",
+        "email": "594774261@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ivanfan",
+            "email": "594774261@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-three_basic_1.0.0_1688722479506_0.8190325112683294"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,48 @@
+{
+    "name": "03-custom11",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-custom11@1.0.0",
+    "_nodeVersion": "14.1.0",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-lmUnrKWC/NEMYSj+o3DLgu8oe356mYlgBBDJB7xTMashV7ovCaKAhemC7Wp/d7dwHnJyVkzn+vXcHhQyVGKB3w==",
+        "shasum": "26f07ee27dc2f8bb61044761492b0d206589f027",
+        "tarball": "https://registry.npmjs.org/03-custom11/-/03-custom11-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 409,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCkq5yIzZkxht72VKFNOdABGH+rfMeAU/dzrdfyQkskCAIgYC0kjvItv/7Nioin5vM44AW/IqSWNeovkDhCYhEjink="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjGASCACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpCNRAAmpH1+RMxM5eUZe26Z48YE7yVQDzsiTbQ/qKpDbEc8EVG2x5D\r\nwVgfD2L8b37bHJhkSbPIfbEhVwMcvfB/95BczZU96IHG1Qh1LGPlvL4wg00m\r\nirQ1scVlamkoV0Mek7BjuluUpAOwtMgqp9EF+VZykAr1fLTJJaXFuUiV34hq\r\n+jcFlJfH3nO1dcIUsBpJkIKJY9JtYA8ltE+Zucv8ks8oNf1DQ+KhqZG1pl4U\r\nOb591wxPEo/l6ECxvO3yV7WZuzykV8B8QHmKkBhMraVvoddU6c129kHwKdGz\r\nfR45QT3Q118IYBA0LRJHv6UrBlCv0CFCaqMhOVTPTFxKAn8EQs6Th71Jr70o\r\nx/+Jm41SixHSdjbRrTcYvOK79uf2kOpWHlD63Lmex9fq90QSAEUF5lJhRcwg\r\n6O0+1MIZgPlKyIry7OlsFbeUOEYH2V3aWXZBkow1VojJr23WaRwgTZOCo83e\r\nG2i0QHwgrMUjLBBatr8k4vXLcdeYtwpWMQT/rmg0Rj++IpE3YfLMz9d13AgX\r\n9KBcKjnSj9Cy9k9J5Chjs0WUJqX/0m6GjrmDgeZJnp1vlCxL/Zr750mpksoq\r\nw0uHkrpcwgDjmW3yXyVLkJZuDnaqjqM3NRjaf7vyu4nDMgJHrU00qxvF6py6\r\nau2iblW5KgRbInqJ0nDgHC9RDUK85vu9wtY=\r\n=p97L\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "huanghao1412",
+        "email": "huanghao1412@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "huanghao1412",
+            "email": "huanghao1412@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom11_1.0.0_1662518402740_0.28093129814570705"
+    },
+    "_hasShrinkwrap": false
+}
