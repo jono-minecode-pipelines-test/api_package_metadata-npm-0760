@@ -1,0 +1,64 @@
+{
+    "name": "1992b-dkvn",
+    "version": "1.0.0",
+    "description": "The Intelligent Energy Management System optimizes energy usage in buildings and facilities through smart controls, energy monitoring, and predictive analytics, reducing costs and environmental impact.",
+    "main": "index.js",
+    "scripts": {},
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/medytemperan/Intelligent-Energy-Management-System.git"
+    },
+    "keywords": [
+        "sample",
+        "npm",
+        "package"
+    ],
+    "author": {
+        "name": "medytemperan"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "lodash": "^4.17.21",
+        "axios": "^0.21.1"
+    },
+    "peerDependencies": {
+        "react": ">=16.8.0",
+        "react-dom": ">=16.8.0"
+    },
+    "_id": "1992b-dkvn@1.0.0",
+    "bugs": {
+        "url": "https://github.com/medytemperan/Intelligent-Energy-Management-System/issues"
+    },
+    "homepage": "https://github.com/medytemperan/Intelligent-Energy-Management-System#readme",
+    "_nodeVersion": "20.10.0",
+    "_npmVersion": "10.2.3",
+    "dist": {
+        "integrity": "sha512-Nl9vRUjh+rAQulUBIWmoAi+CmuSXF7NLK/AvGdOBZ3X6z6y30xD+VY27KSG1QQjNN/ZIw4l05YEbYB5vYYeuBA==",
+        "shasum": "a3658eb752909e44c851ed6ebb3568eab86b3fc3",
+        "tarball": "https://registry.npmjs.org/1992b-dkvn/-/1992b-dkvn-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 2659,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCjLZzgkuFb6PYksyKrLTWHMvRqmyny9AFAkhEad+SObQIhAMC8McIArtKo5eyUlMgXbx38K4fwDodQvDppx8oJR10B"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "medytemperan",
+        "email": "remedytemperancer@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "medytemperan",
+            "email": "remedytemperancer@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1992b-dkvn_1.0.0_1709471082940_0.13629692783533232"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,44 @@
+{
+    "name": "1903bltx111",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1903bltx111@1.0.0",
+    "_nodeVersion": "16.9.0",
+    "_npmVersion": "7.21.1",
+    "dist": {
+        "integrity": "sha512-xo1SuKljplMTOuYeFusp0a3du2JuBJf3S82WuWYj1Wn/90eVv/XGWiqxIQSALCzCtFKt6TgyzNeNEazScDmSxw==",
+        "shasum": "2ab63bb76f4e988baeaaac7c23fdcd6580372b63",
+        "tarball": "https://registry.npmjs.org/1903bltx111/-/1903bltx111-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 229,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhOK9+CRA9TVsSAnZWagAAO/8P/3dILKSQI5kSgB8JKgEE\nTXXe2PGORQBe1CE6WX6zR04fvN4z5VQdb6xF5sVk8DaKLQpsaskwDCs22kln\nYCshC1bSU8sFLOy1enaJsw/SSjGpipdwAmI4Rf0ogY1g96HSNW+2/6Smd2YJ\nupxjHWuGH2EIP8W+cnwqfN1kAhOR9fkUTcj5iAX6+8WAaFPsgrVm0rWV+YKU\nL7YFeYjJ7czuJuvGweTfhliTcPVTMXvN/6iOOzvxTcwQBPfi9KtzWfKiC9lC\naoSRBo5XhRlZ2UAxNrx3M6DSO61gHgtVGHU7Gcm/lG5BnPpAbyijATtpm6vr\n7K8Suy6MhZln8524JOWjAQoglrbwGdB+tBmHp0k8f9vukaKkXM0PCP+NjzmU\naJgde76YZydDdVPZLENS1E2IPJdvvNLbYve8HP5tvJKS8Qp00VQJry5uDZwE\naLkMNRIiUARX1ZTbNDLKW7I7zu7BUKPW7wj+lhePhRBYFvOD2e/t2gkMwJrh\nICsvclhESp8PS9kdrZzmJcquQojYl+YibxWQlpCq7QjmDnsMrSdCd4giyg3M\nz47uGMFL2f0nLzgzoAKvWpanyxgWygUuk4hN4lVZAZIAAqPo8fiBvKl4P/RY\nAgN9/HurQuOZeqzqtgr1NzaxIk1AI8pXsL/QSCkcdFjzqJyMLMowG4N1BAZO\n8L4m\r\n=Tx+/\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCSNOz5f1lUbAYHTBzfL2GovL18awluZtAHMuCWO3DZogIgR9XzUdZQaxcHi0y1NJU0r9pl81KBXQW5SGWP+BRyQWU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hzcxiangzi",
+        "email": "1059001171@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hzcxiangzi",
+            "email": "1059001171@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1903bltx111_1.0.0_1631104894598_0.6985959009816165"
+    },
+    "_hasShrinkwrap": false
+}

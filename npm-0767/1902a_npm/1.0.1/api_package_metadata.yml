@@ -1,0 +1,44 @@
+{
+    "name": "1902a_npm",
+    "version": "1.0.1",
+    "description": "\u5b57\u7b26\u4e32\u53cd\u8f6c",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1902a_npm@1.0.1",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "11.1.0",
+    "_npmUser": {
+        "name": "lanjian123",
+        "email": "947404912@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-bSe8QHk8xLIe8u3Ff3axCg2tfx+p8V3Ns2PSojAl68E81b8NyZVmD3zFc1DBrZKvUJbZP3px72xBTLt2MZSiXw==",
+        "shasum": "cc7b21bfff656737db8abb8814dabfda9b4610a8",
+        "tarball": "https://registry.npmjs.org/1902a_npm/-/1902a_npm-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 373,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdOqQMCRA9TVsSAnZWagAAQOUQAIC60ZI1PFcFliAYvcq9\noYqpZkb4LrC1eLbFfz2/zlyPU4wjewWLF1X+jtECNF5CzdIRkIJaDBxwDhOP\ne2EgfgHM6NXt3tfnVlY/94jHzemv8G1lFC8GPtEUzz8vRjgdQ399T4DTGnVS\nER3jsXXvVXl6mi+oqa8jTBOD7wXdjNpQO0OQ8UtsyRAvsCZWy/9QksVwPm2K\n0cmrCXL/M7Nxl3w1yHbUxPTngtopHtgXhxzXysxsHAJ4bjnk0kzAIJ9G6n3O\n4NHoYF3v1Zm00v6sNqWxjsp9qdxK6FBR2lx4izsISjDL4iZl5YRIiKukhfLG\nFdJ4RlduBV1gPJhdGb5Fst8gJxTIWsRup/GajNXhHzfQIVZF2DIU3XXz8DwG\ntheMw9vS3FGaKhuYEaAqNkypjXK/Z9fisgkIpiLI3divXzoBJpqzp9/uZlAg\nJ1/zXJBirO2SrD/jIaNEQkbT+qEfjYZB7CE9sPT7pFpUErfx+N4sJLq7sJzK\nPxRiA0uX3D6+mCbJTxJylAOFMcBkUW4Wbi022alOPImXrIZfivC28ZYvOVB6\nErtHMSBQpyIiOhplAU4yXrJMgP/OLen8LRg473AJy3prV1eLiZT6vDHiQq9t\n2uW5WVx+uF60ZONdYCHHRN52JbpWTIELnSc9iqRcrsJVPkGPKW6p1D/8LUkm\nqG30\r\n=d8IZ\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHt5AhOwivO2s74UAXm2t0qliZa6T4Ydohfy5CkH3DW/AiEA8bdNaqWguhhKpinOg2eT26eCqpEwfNmypIFXklpkTdA="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "lanjian123",
+            "email": "947404912@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1902a_npm_1.0.1_1564124171953_0.43475698370245297"
+    },
+    "_hasShrinkwrap": false
+}

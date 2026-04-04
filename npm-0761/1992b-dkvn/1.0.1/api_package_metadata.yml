@@ -1,0 +1,70 @@
+{
+    "name": "1992b-dkvn",
+    "version": "1.0.1",
+    "description": "The Intelligent Energy Management System optimizes energy usage in buildings and facilities through smart controls, energy monitoring, and predictive analytics, reducing costs and environmental impact.",
+    "main": "index.js",
+    "scripts": {},
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/medytemperan/Intelligent-Energy-Management-System.git"
+    },
+    "keywords": [
+        "sample",
+        "npm",
+        "package"
+    ],
+    "author": {
+        "name": "medytemperan"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "lodash": "^4.17.21",
+        "axios": "^0.21.1",
+        "sjf-2094mbn": "^1.0.0",
+        "project9aol": "^3.2.2",
+        "ocumen-jk98": "^1.0.0",
+        "g45-k2cv": "^1.0.0",
+        "46-kvlv-ivkf": "^1.0.0"
+    },
+    "peerDependencies": {
+        "react": ">=16.8.0",
+        "react-dom": ">=16.8.0"
+    },
+    "_id": "1992b-dkvn@1.0.1",
+    "gitHead": "534d34e5abe358606bce2f7adb9b63330e80c9ec",
+    "bugs": {
+        "url": "https://github.com/medytemperan/Intelligent-Energy-Management-System/issues"
+    },
+    "homepage": "https://github.com/medytemperan/Intelligent-Energy-Management-System#readme",
+    "_nodeVersion": "20.10.0",
+    "_npmVersion": "10.2.3",
+    "dist": {
+        "integrity": "sha512-J2HDt1ZuGmPjFUfkAf4Z44sgPbSMbrGpVomAJAWcnLa1yJqna7kuScmxLKcoo7o9aUss5FU8SY3kh8BYWh6mhg==",
+        "shasum": "9cb64e34f32b6dbad5d58e56691688466abd16ba",
+        "tarball": "https://registry.npmjs.org/1992b-dkvn/-/1992b-dkvn-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 2995,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEBROpKiMqBTl3nqeITS6dtW9FTbRTUf2IfzmRuF1nZRAiBeZ0q0jN0rlyhI5m5nS/iIKEAzDEPcEsMb62enrn3YKA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "medytemperan",
+        "email": "remedytemperancer@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "medytemperan",
+            "email": "remedytemperancer@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1992b-dkvn_1.0.1_1716348536998_0.763866611972402"
+    },
+    "_hasShrinkwrap": false
+}
