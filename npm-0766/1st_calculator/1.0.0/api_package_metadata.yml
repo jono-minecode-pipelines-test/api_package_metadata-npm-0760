@@ -1,0 +1,47 @@
+{
+    "name": "1st_calculator",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "bin": {
+        "multiply": "bin/index.js"
+    },
+    "_id": "1st_calculator@1.0.0",
+    "_nodeVersion": "14.17.5",
+    "_npmVersion": "6.14.14",
+    "dist": {
+        "integrity": "sha512-dzTmBTIwsZOPOZ8UGh9w9ExcRokUEgtSf7AfoXQ4+kqM9Gstvex+eOtoVHTJEMFZFvt1+iNArSlZ8UcwE613BA==",
+        "shasum": "34db2b9de62cb6aae4c9fedc57b73f59b8c7f371",
+        "tarball": "https://registry.npmjs.org/1st_calculator/-/1st_calculator-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 13098,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEDKlKJfnLdYushIFa5EhXQPrO3c9D37PPBNyxhgdcm3AiBNwcnqKliZTUUyFTwITpl1c9682jd4QNZUrWllVuljJw=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkKmaNACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmqy6g/9Ho3hIh6MVt32VEFkGMrvW2qQaU5VfaSJ/YHGnqGNxQsapeQM\r\nuqttxbiFHaFlBV2kKvMy7jXgFsI5/Rqznwlhp3vqkZO3HJrvrVWEd0/P8ruh\r\nowGW6sVgoSuFkvaEf49nIz8Lvq02Bx+jfAiftvBb09F+TBs+zudbn17y4lCB\r\nMaxqiISP0vyESSxlGxi0vba26eHq7POE2AuruvILUikcOYKsknnQRzpFJRrZ\r\n31Gz2o0n5NsNWUjnDkyUN1UgrmB/4FWmcMMh+VGVGUMG7DnBCbKmYcxdX1T3\r\nEg+mnYC163C+hLzTrBljwHT/oI1Yl3hXuaoSkNEnOy9DO6WiC9P+Yj1gOXel\r\nRuYXzxr9mqOSYjmd3ZXBQXIq1ygjWqrvFjap+kSoZ+8B0L6chcTaL2McSZhD\r\ns22CDTf5b0makiKGk9tVVjCbjxL4GdepKzlW8Bz5319yBZp/0tHy8SRVkaNK\r\nCKvyXmPThli9noU+LDFKk//oUs+bRO5/Hf4xfgg36yUNMNAgIfr3YmDBJUo7\r\nbCTqJ4CJCkUHrvTL+Npil9ilskQ1MJTO5goID+ogM29WwntsjXZ9E/KWgKaq\r\nyXcBk9qC2fyPVw+DMfENaJCJ+jvaZVagzQDzCeoSgSGuBJTajS6VksgqTmRw\r\np+wFji8WbURKl/+Pf9QYy9VeUrVUYa6fonU=\r\n=HBQ8\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "azamwahid",
+        "email": "azamwahid@outlook.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "azamwahid",
+            "email": "azamwahid@outlook.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1st_calculator_1.0.0_1680500364867_0.1944173198818857"
+    },
+    "_hasShrinkwrap": false
+}

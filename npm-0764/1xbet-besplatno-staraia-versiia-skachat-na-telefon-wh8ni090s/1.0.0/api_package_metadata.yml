@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-besplatno-staraia-versiia-skachat-na-telefon-wh8ni090s",
+    "version": "1.0.0",
+    "description": "1xbet-besplatno-staraia-versiia-skachat-na-telefon-wh8ni090s",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-besplatno-staraia-versiia-skachat-na-telefon-wh8ni090s@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-U0s0Yt1QodVZi5QI5GvLPMHoIHOqyPTw54Udee81K+CihGLuQY0iw/dj+l4AlDQNIj/gD8FrwJlLSi99IZODag==",
+        "shasum": "2d6e03a096ce4a4e3614083801018c4a5fccd058",
+        "tarball": "https://registry.npmjs.org/1xbet-besplatno-staraia-versiia-skachat-na-telefon-wh8ni090s/-/1xbet-besplatno-staraia-versiia-skachat-na-telefon-wh8ni090s-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 6811,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAG5PhfIiYHmeGnTacVfIfRVgDwo4CTTzZvVrb1BCzRkAiA1/4txVha5o9iL0NjeT+aYoCTX7QPjKV8YM0zInQj+Dg=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxHFACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpIYw//dslAVBD1zYvN5WLKx71SfYlgIXQFGrLBROP3JKdV9pk2qs8Q\r\nm7jbRSWigXzOyOAfxnQHLkMeh8e43KN4kMb3w3tgdfBPf8So1Z2XCjTWYPSc\r\nOhBjS5ZVnWYV7rbJrBpv4Zn+CdjGUSIXhlZd8Rg1g8wLbnscrYcmWJl9uPkI\r\nPMXsailP/kGG2uyQfIkZ6XzKq6/Gk3M8Lx2pK3c6Cg0eGkCmsQCBKS0OI91p\r\nUG8LnZWP/SA1TVohmWSIby8DfZRdAUqGvf673WD6c7jLtMrZIWs1hiVN7v61\r\nkAKZ24T2Zb/hTfKOIXbESH3R+/xm0BCnHJZC8FnqsdezQwx2zFpGmgD2V552\r\nyE9EM3n5WnvMuhIyF8Li53Tv6CdJjeJ5i6RFuwB40kpHS72h1S0H9Okb2zDJ\r\nhBfF77/RZag4UBFmpg976JEd0tfy/shKEstIfqISP6DoWAtPAGzP7lUzvk7X\r\n4/KMcT2dh0lcq72uD96rLsHqSsPC+GpY80dMFTWkLWOC0e8oJCmZ00OFqPw5\r\nDeqkcXfzEhwpRMzVSS/mtt6Aw9qV/NCZzKW897/ZDl6whT/uFSK6RW7fjS5M\r\n6n2us2hVaeNYaLWlqcm3Up2D65FmCsRLITO7bF5VImwZEwhU/j2PYDmqyA7u\r\nIVUY9dApA/3cNUJXz5sVNCHesR5JXDHRxFA=\r\n=ZKAD\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "chbgwjbohyrh",
+        "email": "chbgwjbohyrh@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "chbgwjbohyrh",
+            "email": "chbgwjbohyrh@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-besplatno-staraia-versiia-skachat-na-telefon-wh8ni090s_1.0.0_1682117060889_0.6879413008148068"
+    },
+    "_hasShrinkwrap": false
+}

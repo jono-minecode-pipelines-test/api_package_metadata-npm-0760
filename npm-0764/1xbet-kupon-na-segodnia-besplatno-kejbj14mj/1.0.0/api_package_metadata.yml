@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-kupon-na-segodnia-besplatno-kejbj14mj",
+    "version": "1.0.0",
+    "description": "1xbet-kupon-na-segodnia-besplatno-kejbj14mj",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-kupon-na-segodnia-besplatno-kejbj14mj@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-aDoZdZxrwQ+ynF40GtHgZagl0G3rGKtmcTN4UvBW03i0C/+UKflBM/fR41HPt+RsvbfvoqK6tu7exlRI8zLoQg==",
+        "shasum": "9d429d72598c8fd34c83496612a5cbc00662a95f",
+        "tarball": "https://registry.npmjs.org/1xbet-kupon-na-segodnia-besplatno-kejbj14mj/-/1xbet-kupon-na-segodnia-besplatno-kejbj14mj-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 5677,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIE7yTyFhDSMa6f7gPdw3gPTbayQRwtxYqmROdpnOSt+MAiEA3c/qm0gB5NxkKziP+PMCFFTfoPAoG+mp8ujt0ys+X6k="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxFKACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpA8w//fiwnxynSJxDDqHWFWXM+DW+utFkmQIcAeYmlfKFzBX+NxXML\r\njBv34vz7rm0ZsquyiIxnC3nYqkYN10gvhRF91nBFR9JWVZqU+Z7GDnJNjkWY\r\nZ1A3TlMRtRAw6MkY0iB3cpPJgOC9DRT1trud2hRrWCrcOkf2F8aDi2F/Qh+w\r\nVDOd+c6taSVRYXPbLKt7oXt6BPsbZFeuCcGxu5qu3dqMEjfGdBwdIPMEcSoN\r\nptALxOl6+5CLzwRp988B13jgJgQfKSMEVo9KVqAMJm9Legg9vW26SH2zwr6m\r\nHnIEKhynlSQ+DWNkkYlE7xgz1ZPagr5V8z2sLmoFXQNzyKqgsDabT54+8xb0\r\nDAPzIcwQlPJN1gRX+FpHFJDoBnRQ9Fnp6G+fVyVsg0DdMHIMfFChdpH6WNFq\r\n1C2Qu14EM7rIXXwpx4rxNS4672Fuz/9Fn+jdKOOuSq0mBSr8c+JgwIQEnHAK\r\naTsSPwQiKfcqVoaRcvVNTR7VicjTy1mRooUiWq/9B7XXD7VF8VOO1OFJC3qI\r\nWafCjTristpWqBLcmOz9X9CJd8e0eydA+cnj3S86TGBHJ5dkHHtl1G0Pbmfv\r\nLFHE1gU3hFgn/BsHHyHOMsONwqa7g5to93a1FhGveuAXwDgHxGMvJ6Vj08sE\r\n967GQVxlQCBX5mWNa+BlBd69Gwf8/+1o9+M=\r\n=nld5\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "dhvhquzzvzze",
+        "email": "dhvhquzzvzze@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "dhvhquzzvzze",
+            "email": "dhvhquzzvzze@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-kupon-na-segodnia-besplatno-kejbj14mj_1.0.0_1682116938456_0.44936323246882415"
+    },
+    "_hasShrinkwrap": false
+}

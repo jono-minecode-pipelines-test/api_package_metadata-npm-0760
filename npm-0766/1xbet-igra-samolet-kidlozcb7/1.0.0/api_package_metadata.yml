@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-igra-samolet-kidlozcb7",
+    "version": "1.0.0",
+    "description": "1xbet-igra-samolet-kidlozcb7",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-igra-samolet-kidlozcb7@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-8iGjkGa6OOY4EC8d4jWblhVzyKEQF+xOXQIUHlmvJJy9QJj4qH93x4z61nHY5Q4eXdhyAq6YnoMyPoDM39V3Wg==",
+        "shasum": "f688d1f1510258c2b69744abd995d831a82303a6",
+        "tarball": "https://registry.npmjs.org/1xbet-igra-samolet-kidlozcb7/-/1xbet-igra-samolet-kidlozcb7-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 5322,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIH1hAfoaCsb+P5r6RBtg8iiL4BgfMrwRV+fiEqySsSlNAiEAwceNJnfUm3oOHdrN2YRwbPahcapeuWaycrdO9EzJ8tc="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxJEACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrfRA/7BtwwmZXSEMbDWJ74JKKX9hQuEYL1sTW2GHISnGta9WFA24v9\r\n8j1Ktxl07Eq5u4ncx456BW9i9iY+T5uLZ9I144X4tqC7UcKa7A8fBRvC2RLy\r\nQnJursg7g2KkPRzulm04vakACWsK/4RJZ/s4/cnTBDiShSi1vxYhoJ19g7Mc\r\nRSsYbIXo73Cl4xUoqgIIR+KxtPO2w50AnRfQ9ZSQ7NKiPMPWqwzzka1DPNFZ\r\nyWYokxAO7Xfb9HqTalyW14uq5cYM0naO3QTB+AuAv4Ccoe1iuqhznqITSp5q\r\njrtr3Lp7E3o0agix5mO1B6AuGJpiMZsHGMeu4b4jUT03Gi/U5GzQq3yoUS7I\r\nSoCq7Srcd8ewMZWACQYCji+t+WA16IbIvf27Jjoj2eB74OVwJofhwVJLpT8O\r\nMUtKFz6SkE2P4Td41C54B4fIEGfsQmurNtAoT1zKOAZgdcT+F23OMBrD2DJI\r\nO/yq1DavyZb6ZNoT0hwlNiDqMX3goIv35d3E4NHhDNLppwHR0MgxRGUDq7c8\r\nas5tBzZpo37eB47ZMrh4D+Ml+FFiNgkfoU8kYLwYPKdMOYhLcnamNbk/SVZ/\r\nn64i/AFKXquRlK+R37PIAVTjIPI7BiSfjIDk/YKkfgKmO7HfPpAUViVwRW1g\r\nFJWbPZDhvKAQNELQbWJe7B6A+7K1b3Tudsg=\r\n=kn0M\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "vgiwoamljwig",
+        "email": "vgiwoamljwig@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "vgiwoamljwig",
+            "email": "vgiwoamljwig@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-igra-samolet-kidlozcb7_1.0.0_1682117188382_0.26835056227241316"
+    },
+    "_hasShrinkwrap": false
+}

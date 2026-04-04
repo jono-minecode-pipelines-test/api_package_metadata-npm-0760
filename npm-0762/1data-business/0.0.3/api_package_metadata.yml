@@ -1,0 +1,67 @@
+{
+    "name": "1data-business",
+    "version": "0.0.3",
+    "module": "./dist/build.es.ts",
+    "main": "./dist/build.es.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/build.es.ts",
+            "require": "./dist/build.umd.ts"
+        },
+        "./dist/style.css": {
+            "import": "./dist/style.css",
+            "require": "./dist/style.css"
+        }
+    },
+    "keywords": [
+        "vue3",
+        "vite",
+        "element",
+        "business",
+        "component"
+    ],
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite dev"
+    },
+    "dependencies": {
+        "element-plus": "^2.1.4",
+        "moment": "^2.29.1",
+        "sortable": "^2.0.0",
+        "sortablejs": "^1.15.0"
+    },
+    "description": "- npm\r    ```ts\r    npm install 1data-business\r    ```\r    - yarn\r    ```ts\r     yarn add 1data-business\r    ```",
+    "_id": "1data-business@0.0.3",
+    "_nodeVersion": "16.14.2",
+    "_npmVersion": "8.5.0",
+    "dist": {
+        "integrity": "sha512-e7xhUqSo+N0r6uK7uNenD/Gj3x2cO3cpuPYMLeIe9iDYCA15SbpbhpM1SRrHk9XZHm57tgEgHjVArv81dDWTzQ==",
+        "shasum": "feaba2e35d624252c0fbf36284589b395b3fe98c",
+        "tarball": "https://registry.npmjs.org/1data-business/-/1data-business-0.0.3.tgz",
+        "fileCount": 7,
+        "unpackedSize": 1450479,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCID4CPgw8Dle6sbHyKasiUXQ42xoV/Paa9bDvf+x0FyBaAiBYZE4cRpszbUBU9RQBieQXJex3wyxg1pFxWo18sAVP4Q=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiRtCbACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmo0bhAAogiDjBsjgJmsb97iRj8Odvw41Zx/tUulObmB0xSRzNtoNPhR\r\nz7MsglZTGfpyP/mGxqOEQu4HxAG1V0r9rUfzgUmpwhujKGEPD9CfCwbic7xp\r\nbq/7VGl/jsP0oWERmh3RaeFlpmr3FZnVMlsSd4553FIL6E321gAkW+55i3mQ\r\ns84lrqr9HNxupz/7z77n2XfrYEggemLzOdbMQ+IN+g3aaZeHqDQHXxib34rK\r\nj9hC0I1eYCCWbLSTxU6p/dJ1EJHjI5CQ3y7UTf+GRbxNIn22pZ9L/kxqJnDx\r\nKsRMORq926ZFZJvOSfwBzDv+IOxLJ7IbJHY870mg3C2Quonaw2fXoNa8x0zC\r\n0ECP1pz7ojnbHvC9LHGIZNnQHL93C7u4gwmFv91Ug5bdF7auGwrS6tIVEwFz\r\ngHJEwbU5DPV32uc0myqv0Jm1kYDmuCTzlKz9ENbzFxL0Q2nwi0kptPl2S8Hw\r\n3B/H4B3JoZ0hyR2Nlg63gqSija9kmTo5tyM29ecRCd/B/Oak+0m0LQjQrJCa\r\nLZrRelO7ykzKFfC7WvLaNzYMw0zSLsneR7lBVxdv9pooramdt/vC9XEsltXg\r\ndfZ6j+IHS2VUlOdrHZtvV5fAVPq6mxct/Oc20AfegRkiJFWEcpt2sWxSH5+Z\r\ns63inFB1UIRntvBqN9VwNzKofA03h8N+FVs=\r\n=iohe\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "leo19921992",
+        "email": "1035205961@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "leo19921992",
+            "email": "1035205961@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1data-business_0.0.3_1648808091457_0.0638930957540973"
+    },
+    "_hasShrinkwrap": false
+}

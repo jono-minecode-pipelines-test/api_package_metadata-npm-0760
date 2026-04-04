@@ -1,0 +1,45 @@
+{
+    "name": "1iqtca",
+    "version": "3.2.6",
+    "description": "1iqtca",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "jeffedwards71ew"
+    },
+    "license": "ISC",
+    "_id": "1iqtca@3.2.6",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-vzYkefPlssbBDlGxAmgbEQ+xkegbiWS0aXngl5QRW5HB74TUoZpdLXfDCaStSkoNX8io0aUghFeDHV5SkJOxUw==",
+        "shasum": "3afcc8e2065f7f6823205e0211e19ad67b260ebf",
+        "tarball": "https://registry.npmjs.org/1iqtca/-/1iqtca-3.2.6.tgz",
+        "fileCount": 2,
+        "unpackedSize": 731,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCeNGRQPfYbFLrdWN8BlljdlN1brqS3GA4X9E8CVGPAyQIhANDM2XW28syQdNCYQQwsonAjgoW2zPGfnaLmj78djLIl"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jeffedwards71ew",
+        "email": "jeffedwards71ew@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jeffedwards71ew",
+            "email": "jeffedwards71ew@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1iqtca_3.2.6_1683370242693_0.48814324773670115"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,64 @@
+{
+    "name": "1ortfolio-acker",
+    "version": "1.0.0",
+    "description": "This application enables users to track their cryptocurrency investments, monitor market prices, and analyze portfolio performance, empowering them to make informed decisions in the volatile crypto market.",
+    "main": "index.js",
+    "scripts": {},
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ykaand56/Cryptocurrency-Portfolio-Tracker.git"
+    },
+    "keywords": [
+        "sample",
+        "npm",
+        "package"
+    ],
+    "author": {
+        "name": "ykaand56"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "lodash": "^4.17.21",
+        "axios": "^0.21.1"
+    },
+    "peerDependencies": {
+        "react": ">=16.8.0",
+        "react-dom": ">=16.8.0"
+    },
+    "_id": "1ortfolio-acker@1.0.0",
+    "bugs": {
+        "url": "https://github.com/ykaand56/Cryptocurrency-Portfolio-Tracker/issues"
+    },
+    "homepage": "https://github.com/ykaand56/Cryptocurrency-Portfolio-Tracker#readme",
+    "_nodeVersion": "20.10.0",
+    "_npmVersion": "10.2.3",
+    "dist": {
+        "integrity": "sha512-FvQSnGWPsHHMKUeylIS04PJh01ss6LtG5ygTijtbqj3LTNPiSvIOKSBesGziTAfINLN+GgqbwMRoBa+p+Y5fdw==",
+        "shasum": "c6885b09bb2b3ea8491c169622e9a873b12da253",
+        "tarball": "https://registry.npmjs.org/1ortfolio-acker/-/1ortfolio-acker-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 3032,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQClLryOiyv/z44B3J5Nd8gTOwyVkNsW+MbgoHPgNz0z1QIhAItpsYwUIgft/CZS3fg3nPtAqL2aHtMYkgmlsfe/onsH"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ykaand56",
+        "email": "tanaykaand561@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ykaand56",
+            "email": "tanaykaand561@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1ortfolio-acker_1.0.0_1709458183980_0.3626905216209466"
+    },
+    "_hasShrinkwrap": false
+}

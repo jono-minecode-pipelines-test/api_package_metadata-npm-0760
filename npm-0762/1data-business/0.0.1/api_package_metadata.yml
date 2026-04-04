@@ -1,0 +1,84 @@
+{
+    "name": "1data-business",
+    "version": "0.0.1",
+    "module": "./dist/build.es.ts",
+    "main": "./dist/build.es.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/build.es.ts",
+            "require": "./dist/build.umd.ts"
+        },
+        "./dist/style.css": {
+            "import": "./dist/style.css",
+            "require": "./dist/style.css"
+        }
+    },
+    "keywords": [
+        "vue3",
+        "image",
+        "viewer",
+        "vue",
+        "vite",
+        "preview",
+        "picture",
+        "photo"
+    ],
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite dev"
+    },
+    "dependencies": {
+        "element-plus": "^2.1.4",
+        "moment": "^2.29.1",
+        "sortable": "^2.0.0",
+        "sortablejs": "^1.15.0",
+        "vue": "^3.2.25"
+    },
+    "devDependencies": {
+        "@types/node": "^17.0.21",
+        "@types/sortablejs": "^1.10.7",
+        "@vitejs/plugin-vue": "^2.2.0",
+        "eslint": "^8.11.0",
+        "eslint-config-airbnb-base": "^15.0.0",
+        "eslint-plugin-import": "^2.25.4",
+        "eslint-plugin-vue": "^8.5.0",
+        "sass": "^1.49.9",
+        "typescript": "^4.5.4",
+        "vite": "^2.8.0",
+        "vue-tsc": "^0.29.8"
+    },
+    "description": "- npm\r    ```ts\r    npm install 1data-business-component\r    ```\r    - yarn\r    ```ts\r     yarn add 1data-business-component\r    ```",
+    "_id": "1data-business@0.0.1",
+    "_nodeVersion": "16.14.2",
+    "_npmVersion": "8.5.0",
+    "dist": {
+        "integrity": "sha512-E+8kM7wgYZKeOv38YWGgseioHYXM5mqCudGDz7lJVkT9GwIv/Hr7WcDr3bP3WFJNBJkfRxo866Ef8Y8Q7DD9vw==",
+        "shasum": "52315870a92f971ea7b23c1e5d705d40ea3ab718",
+        "tarball": "https://registry.npmjs.org/1data-business/-/1data-business-0.0.1.tgz",
+        "fileCount": 6,
+        "unpackedSize": 1439208,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCRhi5e15zOti0BM15bhYsolXoR/Baf8qyNTcwj5Ld9eQIgQQ6KmMxLhpI7n0jQfiGHOOp8SHIXo5r2JIqkezQDuoI="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiRRUTACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmrl2g/+JGIz9r5XK7k4tT5/NiIaWR8AcFAJ9DCqwZ9sClk6a1U0fXfp\r\n/4DwpcrVoW/R8+hbNZYjQiIRr2hbFTqIrxrWHFO7DesPGjhsRA58ZST8yHNx\r\nmLwm6A8KWk1shyolMTLvxN2s+dY6wqBtvy42qRBYdSxuERQrKZoZEJJU35QH\r\nieETGDEHPPDoM7RFwhvYefIcAGsG845Xgowe2NWNl7x7eYp2EPDwXIWlEHt2\r\nfRO5AGSk9MTmnr9aDzZ0n2I6d6kaZYPOddqTqhwGkVUq+7ty1hhV4S6Z6XhB\r\nrSIAYcAa21WfH7Jr1aoMNHdUYnF4lEydnyESH8EqwvMOSU91Lq+5SIKsn7XH\r\niK1XTi32okUIxVlktYzStAnxB+fTI9vCzlDwTERD1e6emO5Q3A+PFp6NQL1a\r\nd9JZqU70xk32AxO/nN0CgpJ31DeMJqcAWJ/+fzt29erx/YwSkWbg2ItUJK8D\r\npOtkIkv5kd7s9XUhwMWhOtChv1Jgj2T2mUhHD6WgWc4Ek9U7jN3D7vHg9QzH\r\nNL41aemZcMs9/xOJ8CtFZbuWz7gTOE+94Xctgj4lpWZIhKqggvmkBWAdQ+aJ\r\n3IIennSgLqG1sQa+Fgjfe5j4twhs9rt+zSJvft1KH9CzLVzLbxbr1YZSfZQI\r\n9nz0KXofLNQiT9SqMkj15/02CweE1LnWKJk=\r\n=b1Pu\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "leo19921992",
+        "email": "1035205961@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "leo19921992",
+            "email": "1035205961@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1data-business_0.0.1_1648694547602_0.8018807513727244"
+    },
+    "_hasShrinkwrap": false
+}

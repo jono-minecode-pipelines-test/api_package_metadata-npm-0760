@@ -1,0 +1,86 @@
+{
+    "name": "1cbyc-state-management",
+    "version": "1.0.0",
+    "description": "A sophisticated state management library for complex web applications",
+    "main": "src/index.js",
+    "type": "module",
+    "scripts": {
+        "test": "mocha test/**/*.js",
+        "test:watch": "mocha test/**/*.js --watch",
+        "test:coverage": "nyc mocha test/**/*.js",
+        "lint": "eslint src/**/*.js test/**/*.js",
+        "lint:fix": "eslint src/**/*.js test/**/*.js --fix",
+        "format": "prettier --write src/**/*.js test/**/*.js",
+        "format:check": "prettier --check src/**/*.js test/**/*.js",
+        "build": "echo 'No build step required for ES modules'",
+        "size-check": "echo 'Bundle size check - implement if needed'",
+        "prepublishOnly": "npm test && npm run lint && npm run format:check",
+        "prepare": "npm run lint && npm run format"
+    },
+    "keywords": [
+        "state-management",
+        "store",
+        "middleware",
+        "persistence",
+        "undo-redo",
+        "events",
+        "javascript",
+        "es6"
+    ],
+    "author": {
+        "name": "1cbyc",
+        "email": "github.com/1cbyc"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/1cbyc/1cbyc-state-management.git"
+    },
+    "bugs": {
+        "url": "https://github.com/1cbyc/1cbyc-state-management/issues"
+    },
+    "homepage": "https://github.com/1cbyc/1cbyc-state-management#readme",
+    "devDependencies": {
+        "chai": "^4.3.10",
+        "mocha": "^10.2.0",
+        "nyc": "^15.1.0",
+        "eslint": "^8.0.0",
+        "prettier": "^3.0.0"
+    },
+    "engines": {
+        "node": ">=14.0.0"
+    },
+    "_id": "1cbyc-state-management@1.0.0",
+    "gitHead": "0ee9aa9e0a6b3ea816294409b676676b01eec511",
+    "_nodeVersion": "22.17.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-y7nmKhWrhXNF3lMaM9fhVaxcKCsuuwPawbcZvohQBecbDdgFiyxcS6TIPSQ/K/0+JL5GtCojLwWTB1Ca1XrPPQ==",
+        "shasum": "fcb74cef978a20de02a5201ffbc75239f6255efb",
+        "tarball": "https://registry.npmjs.org/1cbyc-state-management/-/1cbyc-state-management-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 31150,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIHz5N9lmJO5qMl7Og5NJHR6/R3DBiJfcJMolJ+jkmhjYAiBSrsSoWJf5jtJx6LND0j8pEQSDeYgAfn095J5up6a22g=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "nsisong",
+        "email": "isaacnsisong@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "nsisong",
+            "email": "isaacnsisong@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/1cbyc-state-management_1.0.0_1753313279219_0.9257160765766275"
+    },
+    "_hasShrinkwrap": false
+}
