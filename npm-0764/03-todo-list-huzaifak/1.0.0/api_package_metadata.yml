@@ -1,0 +1,60 @@
+{
+    "name": "03-todo-list-huzaifak",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "",
+    "main": "index.js",
+    "bin": {
+        "03-todo-list-huzaifak": "app.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.2.0",
+        "chalk-animation": "^2.0.3",
+        "inquirer": "^9.1.4"
+    },
+    "devDependencies": {
+        "@types/chalk": "^2.2.0",
+        "@types/chalk-animation": "^1.6.1",
+        "@types/inquirer": "^9.0.3",
+        "@types/node": "^18.11.17"
+    },
+    "gitHead": "24118f20e071bbf199b8dc7e37827faf37d82483",
+    "_id": "03-todo-list-huzaifak@1.0.0",
+    "_nodeVersion": "18.12.1",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-Xevm+QVCDTb1BLKlqpQrt7kTVVRDgn5hEMNUPiLlc+k1sE0BbEKz+rZkobO59gC9Iz2nsWA2ubL/3zmjy/DhIQ==",
+        "shasum": "ce885f86519719ca72a10324b984527c2296dca0",
+        "tarball": "https://registry.npmjs.org/03-todo-list-huzaifak/-/03-todo-list-huzaifak-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13997,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCCTHFRDuRCwtwPKgbBC4+wQXlkXqNbWA011WlMGChxMwIhAPQwrUBz8WwmrCpqY1ylr9Q6KWzg9Xxu8v9uhXWWaUB9"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjpNgMACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpQ8w/+ONNyVZ6Lad1Tm5qL47TlBRcLCFiy6sUs8ZaHaQpAJAoFuMeO\r\nqV5PgsfXXQfMmU506zBAmaNAHluKeUdGtkKUkSpxaTYh+Z+Qmf/ZGrztd2N6\r\npHKlA/SjKIPRqi4SuBQ5RwOO9qZxrv3KGxYzVdE4rrH0LFHqflYge0yk9tnf\r\nWk/I5zkR892aoPrsMgcUOCBqBLkRIQf8k1H/D904XI9v48/R7axoqLqY3rRw\r\ntOoJFSQR5gHpUWLY5k2/KLRvICI6XLn4/EP/ThI0npUBHVJb6Nfx5E+yCLGB\r\nqWixvo9FpRC1a75iIUAL8XRzvBa1/IPmwcRZgsY8q0xNa/HPK+HUt4oZUYwE\r\nOrQRF32YAbWO+2x7FB7RD/s1a7C+QX0ATA4TK+ht5gOQ8qiggX6xOIWvuIYx\r\n8gLqyW3hsTPedQquRki9RDP5bz7cL4hnMLmfhjfl/ZGN47KmUIeZT2d4vPLh\r\nvCn3dcMN1rFLpDIHzffg2tgCGwew1MO8u7c3IUd3up9Kkj7RTDvWRorfViv8\r\nrBgmXI71CNnSO3CGTCQ6Pwgj3Zvhd5AF2ghdlJv5Qd/31De/lkuBgeTddHKm\r\nHP8LJbP0n7yp9Gn1g9NiR2iQRWc0c+0wNsvHY2cVdJGpGp4GrktzuW2VyF4N\r\nMbN8R1hkOmlpfbc6qqshJosIO8U5oa6EX10=\r\n=LqV4\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "huzaifak",
+        "email": "huzaifa50100@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "huzaifak",
+            "email": "huzaifa50100@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-todo-list-huzaifak_1.0.0_1671747596431_0.16528653405625615"
+    },
+    "_hasShrinkwrap": false
+}
